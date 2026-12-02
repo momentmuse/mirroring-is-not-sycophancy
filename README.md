@@ -54,6 +54,10 @@ NeurIPS 2026). The paper is `paper/main.pdf`.
 Figure 1 needs the turn-level corpus data and cannot be regenerated from this
 repository.
 
+## Licence
+
+MIT; see `LICENSE`.
+
 ## Contact
 
 Questions and requests for materials: the authors, at the addresses on the
