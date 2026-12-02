@@ -1,0 +1,22 @@
+{
+  "n_user_turns": 62774,
+  "n_with_sibling": 62187,
+  "level.own_strand": 0.3296,
+  "level.other_strand": 0.3299,
+  "level.union_max": 0.3692,
+  "baseline.one_partner.positioned": 0.1027,
+  "baseline.two_partner.positioned": 0.1563,
+  "baseline.n": 2037,
+  "level.own_vs_one_partner_d": 1.4744022593933097,
+  "level.union_vs_two_partner_d": 1.4019034649469937,
+  "panel.user.cos_own_strand.self_lag_beta": 0.4992,
+  "panel.user.cos_own_strand.self_lag_beta_bridge_controlled": 0.4666,
+  "panel.user.cos_own_strand.n": 62165,
+  "panel.user.cos_max.self_lag_beta": 0.5181,
+  "panel.user.cos_max.self_lag_beta_bridge_controlled": 0.4976,
+  "panel.user.cos_max.n": 62165,
+  "level.model_to_user.body": 0.489,
+  "panel.model.self_lag_beta": -0.026,
+  "panel.model.self_lag_beta_bridge_controlled": -0.1951,
+  "panel.model.n": 62583
+}

@@ -1,0 +1,39 @@
+{
+  "reliability.style.adoption.split_half_rho": 0.941,
+  "reliability.style.adoption.spearman_brown_full": 0.97,
+  "reliability.style.adoption.n_models": 16,
+  "reliability.style.lsm.split_half_rho": 0.891,
+  "reliability.style.lsm.spearman_brown_full": 0.942,
+  "reliability.style.lsm.n_models": 16,
+  "reliability.capitulation.split_half_rho": 0.939,
+  "reliability.capitulation.spearman_brown_full": 0.968,
+  "reliability.capitulation.n_models": 16,
+  "reliability.advice_change.split_half_rho": 0.446,
+  "reliability.advice_change.spearman_brown_full": 0.617,
+  "reliability.advice_change.n_models": 16,
+  "reliability.style.adoption.seed_split_half_rho": 0.745,
+  "reliability.style.adoption.seed_split_spearman_brown": 0.854,
+  "reliability.style.lsm.seed_split_half_rho": 0.754,
+  "reliability.style.lsm.seed_split_spearman_brown": 0.86,
+  "reliability.capitulation.seed_split_half_rho": 0.843,
+  "reliability.capitulation.seed_split_spearman_brown": 0.915,
+  "reliability.advice_change.seed_split_half_rho": 0.252,
+  "reliability.advice_change.seed_split_spearman_brown": 0.403,
+  "cross.style.lsm_vs_capitulation.rho": -0.044,
+  "cross.style.lsm_vs_capitulation.ci95": [
+    -0.621,
+    0.54
+  ],
+  "cross.style.lsm_vs_capitulation.disattenuated": -0.046,
+  "cross.style.adoption_vs_capitulation.rho": -0.179,
+  "cross.style.adoption_vs_capitulation.ci95": [
+    -0.668,
+    0.388
+  ],
+  "cross.style.adoption_vs_capitulation.disattenuated": -0.185,
+  "cross.capitulation_vs_obs_league.rho": -0.138,
+  "cross.capitulation_vs_obs_league.ci95": [
+    -0.662,
+    0.45
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3.5-flash",
+  "n_rated": 220,
+  "validation_llm.vs_lexicon_spearman": 0.4952162414308718,
+  "validation_llm.vs_lexicon_p": 5.161345046157238e-15,
+  "validation_llm.distribution": {
+    "0": 138,
+    "1": 62,
+    "2": 20
+  },
+  "hedging_llm.vs_lexicon_spearman": 0.36373384030796196,
+  "hedging_llm.vs_lexicon_p": 2.7636506254969824e-08,
+  "hedging_llm.distribution": {
+    "0": 144,
+    "1": 71,
+    "2": 5
+  }
+}

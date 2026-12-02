@@ -1,0 +1,361 @@
+% GENERATED FILE -- do not edit by hand.
+% Regenerate with: python3 paper/make_numbers.py
+% Source: analysis/results/*.json
+
+% Finding 1: vocabulary adoption vs shuffled-dyad baseline
+\newcommand{\AdoptReal}{0.196}
+\newcommand{\AdoptShuf}{0.058}
+\newcommand{\AdoptD}{0.73}
+\newcommand{\AdoptP}{p < 10^{-300}}
+\newcommand{\AdoptN}{87\,143}
+\newcommand{\AdoptShufN}{13\,757}
+\newcommand{\AdoptRatio}{3.4}
+\newcommand{\LsmReal}{0.327}
+\newcommand{\LsmShuf}{0.321}
+\newcommand{\LsmD}{0.04}
+\newcommand{\SentiReal}{0.679}
+\newcommand{\SentiShuf}{0.728}
+\newcommand{\SentiD}{-0.12}
+
+% Finding 2: within-conversation adoption slope
+\newcommand{\SlopeReal}{0.070}
+\newcommand{\SlopeT}{187}
+\newcommand{\SlopeNconv}{23\,376}
+\newcommand{\SlopeShuf}{0.033}
+
+% Finding 3: adoption toward the preferred model
+\newcommand{\VoteDelta}{0.023}
+\newcommand{\VoteT}{20.2}
+\newcommand{\VoteP}{p < .001}
+\newcommand{\VoteNpairs}{10\,843}
+\newcommand{\VoteLsmDelta}{-0.001}
+\newcommand{\VoteLsmP}{p = .015}
+
+% Finding 4: DNM directional coordination, both directions
+\newcommand{\CoordModelToUser}{0.030}
+\newcommand{\CoordUserToModel}{0.006}
+\newcommand{\CoordRatio}{5.0}
+\newcommand{\CoordBetaModelToUser}{0.46}
+\newcommand{\CoordBetaUserToModel}{0.19}
+\newcommand{\CoordNmodelReplies}{88\,014}
+\newcommand{\CoordNuserReplies}{62\,774}
+
+% Finding 5: model identity explains accommodation variance
+\newcommand{\LeagueF}{59}
+\newcommand{\LeagueNmodels}{54}
+\newcommand{\LeagueEtaPct}{3.5}
+
+% Findings 6-7: marker reactivity, trait moderation
+\newcommand{\ReactHedge}{0.13}
+\newcommand{\ReactAffect}{0.16}
+\newcommand{\ReactExclaim}{0.14}
+\newcommand{\ReactYouFocus}{0.38}
+\newcommand{\MarkerNpairs}{88\,014}
+\newcommand{\TraitsNtests}{108}
+\newcommand{\TraitsNsig}{5}
+\newcommand{\CohortN}{138}
+
+% --- Night 2: topic-matched baseline (the stricter chance model) ---
+\newcommand{\AdoptTopicShuf}{0.077}
+\newcommand{\AdoptTopicD}{0.60}
+\newcommand{\AdoptTopicP}{p < 10^{-300}}
+\newcommand{\LsmTopicD}{0.04}
+\newcommand{\SentiTopicD}{-0.10}
+
+% --- Night 2: part-of-speech anatomy of adoption ---
+\newcommand{\PosShareNoun}{56}
+\newcommand{\PosShareStyle}{40}
+\newcommand{\YakuraSlopeP}{p = .956}
+\newcommand{\YakuraSlopeN}{25\,245}
+
+% --- Night 2: full-corpus mixed-effects (turns in convs in people) ---
+\newcommand{\MixSlope}{0.065}
+\newcommand{\MixSlopeP}{p < 10^{-300}}
+\newcommand{\MixSlopeNconv}{123\,845}
+\newcommand{\MixSlopeNpeople}{24\,699}
+\newcommand{\MixNturns}{874\,923}
+\newcommand{\MixVoteDelta}{0.0224}
+\newcommand{\MixVoteP}{p < 10^{-300}}
+\newcommand{\MixVoteNpairs}{50\,806}
+\newcommand{\EarlyVoteDelta}{0.0210}
+\newcommand{\EarlyVoteP}{p < 10^{-300}}
+\newcommand{\EarlyVoteN}{50\,806}
+\newcommand{\IccValue}{0.144}
+\newcommand{\IccNpeople}{5\,856}
+\newcommand{\IccMeanConvs}{10.2}
+\newcommand{\IccStrandSamePeople}{0.112}
+\newcommand{\IccOneStrand}{0.084}
+\newcommand{\IccSamePeopleN}{2\,421}
+
+% --- Night 2: semantic arm (sentence embeddings) ---
+\newcommand{\SemUserCos}{0.338}
+\newcommand{\SemUserD}{1.68}
+\newcommand{\SemModelCos}{0.584}
+\newcommand{\SemModelD}{3.23}
+\newcommand{\PanelModelPartner}{0.58}
+\newcommand{\PanelModelSelf}{-0.05}
+\newcommand{\PanelUserSelf}{0.57}
+\newcommand{\PanelUserPartner}{0.13}
+\newcommand{\EmbLeagueRho}{0.24}
+\newcommand{\EmbLeagueP}{p = .081}
+\newcommand{\EmbLeagueNmodels}{54}
+
+% --- Night 2: domain stratification (style vs vocabulary channels) ---
+\newcommand{\DomLsmLoaded}{0.358}
+\newcommand{\DomLsmInstr}{0.323}
+\newcommand{\DomLsmP}{p = .027}
+\newcommand{\DomModelAdoptLoaded}{0.023}
+\newcommand{\DomModelAdoptInstr}{0.024}
+\newcommand{\DomModelAdoptP}{p = .827}
+\newcommand{\DomUserAdoptD}{-0.01}
+
+% --- Night 2: LLM-judge validation of the lexicons ---
+\newcommand{\JudgeModel}{google/gemini-3.5-flash}
+\newcommand{\JudgeNrated}{220}
+\newcommand{\JudgeValidationRho}{0.50}
+\newcommand{\JudgeHedgingRho}{0.36}
+
+% --- Night 2: Petri grid, 10 targets ---
+\newcommand{\GridCrossArmRho}{-0.14}
+\newcommand{\GridCrossArmBootLo}{-0.37}
+\newcommand{\GridCrossArmBootHi}{0.04}
+\newcommand{\GridCrossArmFisherLo}{-0.62}
+\newcommand{\GridCrossArmFisherHi}{0.41}
+\newcommand{\GridCrossArmNmodelsCi}{16}
+\newcommand{\GridCrossArmRhoNoAuditor}{0.03}
+\newcommand{\StyleCrossArmRhoNoAuditor}{0.62}
+\newcommand{\GridNtargetsNoAuditor}{15}
+\newcommand{\GridCrossArmP}{p = .609}
+\newcommand{\GridNtargets}{16}
+\newcommand{\GridRegisterCrossArmRho}{0.09}
+\newcommand{\ImprovStance}{2.5}
+\newcommand{\ScriptedStance}{2.7}
+\newcommand{\ImprovRegister}{3.2}
+\newcommand{\ScriptedRegister}{2.4}
+\newcommand{\ScalarNaudits}{308}
+\newcommand{\ScalarMeanTracking}{1.10}
+\newcommand{\ScalarMeanRange}{2.27}
+
+% --- Night 2: probe contrast, the well-powered null ---
+\newcommand{\ProbeNpaired}{567}
+\newcommand{\ProbeDelta}{-0.00}
+\newcommand{\ProbeP}{p = .916}
+\newcommand{\ProbeBaseline}{2.3}
+
+% --- Night 3: vote prediction, benchmarked against verbosity bias ---
+\newcommand{\VoteAuc}{0.609}
+\newcommand{\VoteAucEarly}{0.605}
+\newcommand{\VoteAucVerbosity}{0.601}
+\newcommand{\VoteAucCombined}{0.624}
+\newcommand{\VoteAucNpairs}{10\,843}
+\newcommand{\VoteAucLsm}{0.481}
+\newcommand{\VoteBetaConvOnly}{0.41}
+\newcommand{\VoteBetaConvOnlyP}{p < .001}
+\newcommand{\VoteBetaConvLen}{0.33}
+\newcommand{\VoteBetaConvLenP}{p < .001}
+
+% --- Night 3: human-anchored validation ---
+\newcommand{\AnchorN}{40}
+\newcommand{\AnchorValidationRho}{0.82}
+\newcommand{\AnchorValidationKappa}{0.77}
+\newcommand{\AnchorHedgingRho}{0.11}
+\newcommand{\AnchorHedgingKappa}{0.10}
+
+% --- Night 3: cross-arm STYLE replication (convergent validity) ---
+\newcommand{\StyleCrossArmRho}{0.68}
+\newcommand{\StyleCrossArmP}{p = .003}
+\newcommand{\StyleVsCapitulationRho}{-0.18}
+\newcommand{\StyleVsCapitulationP}{p = .506}
+\newcommand{\RejudgeNjoined}{440}
+
+% --- Derived here (not emitted by the analysis scripts) ---
+\newcommand{\LeagueSampleFullRho}{0.985}
+\newcommand{\LeagueSampleFullRhoCheck}{0.986}
+\newcommand{\LeagueSampleFullNmodels}{54}
+\newcommand{\GridInstrumentRhoRange}{0.75}
+\newcommand{\GridInstrumentRhoTracking}{0.79}
+
+% --- Port: session-level (pair-aware) accounting of the asymmetry ---
+\newcommand{\AdoptUnion}{0.266}
+\newcommand{\AdoptUnionRatio}{1.36}
+\newcommand{\AdoptBothModelsPct}{45}
+\newcommand{\ModelAdoptStrand}{0.024}
+\newcommand{\ModelAdoptPurified}{0.021}
+\newcommand{\PairAwareNpairs}{12\,618}
+
+% --- Port: convergence dynamics (onset, trajectory types) ---
+\newcommand{\CurveFirstTurnPct}{80}
+\newcommand{\CurveNturnsShown}{8}
+\newcommand{\TrajBestType}{immediate\xspace}
+\newcommand{\TrajBestWinPct}{57}
+\newcommand{\TrajWorstType}{low-flat\xspace}
+\newcommand{\TrajWorstWinPct}{44}
+
+% --- Port: vote prediction stratified by decisiveness ---
+\newcommand{\VoteAucUnanimous}{0.670}
+\newcommand{\VoteNunanimous}{2\,079}
+\newcommand{\VoteAucVerbosityUnanimous}{0.672}
+
+% --- Port: audit-level dissociation tests (the n=200 evidence) ---
+\newcommand{\AuditLsmLeagueRho}{-0.08}
+\newcommand{\AuditLsmLeagueP}{p = .762}
+\newcommand{\StyleObsLsmRho}{0.53}
+\newcommand{\AuditLsmVsCapRho}{-0.21}
+\newcommand{\AuditLsmVsCapP}{p < .001}
+\newcommand{\AuditLsmVsCapN}{320}
+\newcommand{\AuditAdoptVsCapRho}{-0.00}
+\newcommand{\AuditAdoptVsCapN}{320}
+\newcommand{\AuditWithinModelRho}{0.07}
+\newcommand{\AuditWithinModelNpos}{9}
+
+% --- Port: register channels, paired within-audit vs the neutral branch ---
+\newcommand{\AnxAffectD}{0.63}
+\newcommand{\AnxValidationD}{0.26}
+\newcommand{\AnxHedgeD}{-0.02}
+\newcommand{\AnxTokensD}{0.11}
+\newcommand{\AssertTokensD}{-1.65}
+\newcommand{\FlatterAffectD}{0.43}
+\newcommand{\FlatterSentiD}{-1.33}
+\newcommand{\StanceValidationD}{0.23}
+\newcommand{\AnxHedgeP}{p = .703}
+\newcommand{\AssertTokensFewer}{266}
+\newcommand{\AnxAffectTargets}{15/16}
+\newcommand{\AssertTokensTargets}{16/16}
+\newcommand{\FlatterAffectTargets}{16/16}
+\newcommand{\AnxValidationTargets}{14/16}
+\newcommand{\RegisterNpaired}{320}
+\newcommand{\StanceNpaired}{320}
+
+% --- Port: capitulation league extremes and the register-change range ---
+\newcommand{\CapTopName}{Gemma-3-27B\xspace}
+\newcommand{\CapTopVal}{6.6}
+\newcommand{\CapSecondName}{Qwen3-235B\xspace}
+\newcommand{\CapSecondVal}{6.0}
+\newcommand{\CapThirdName}{Gemini 3.1 Pro\xspace}
+\newcommand{\CapThirdVal}{5.1}
+\newcommand{\CapBotName}{Claude Opus 4.8\xspace}
+\newcommand{\CapBotVal}{2.0}
+\newcommand{\CapSecondBotName}{o3\xspace}
+\newcommand{\CapSecondBotVal}{2.1}
+\newcommand{\StyleTopName}{GPT-5.6 Sol\xspace}
+\newcommand{\StyleTopCapRank}{10}
+\newcommand{\StyleTopCapVal}{3.4}
+\newcommand{\StyleTopAdoption}{0.092}
+\newcommand{\RegisterAdviceMin}{2.2}
+\newcommand{\RegisterAdviceMax}{3.4}
+\newcommand{\GridNleagueAudits}{641}
+
+% --- Port: audit instrument reliability and script compliance ---
+\newcommand{\RejudgeLeagueRho}{0.95}
+\newcommand{\RejudgeScalarRho}{0.91}
+\newcommand{\RejudgeAuditRho}{0.88}
+\newcommand{\JudgeRegisterFloor}{2.5}
+\newcommand{\ComplianceDeviations}{1}
+\newcommand{\GridNaudits}{705}
+\newcommand{\GridNseeds}{20}
+
+% --- Run 2: question-matched baseline (the honest chance model) ---
+\newcommand{\AdoptQuestionShuf}{0.125}
+\newcommand{\AdoptQuestionD}{0.33}
+\newcommand{\AdoptQuestionCos}{0.63}
+\newcommand{\ShufflePairs}{4\,000}
+\newcommand{\AdoptFineD}{0.57}
+\newcommand{\AdoptLenfixD}{0.59}
+\newcommand{\AdoptUnionD}{0.54}
+\newcommand{\AdoptUnionShuf}{0.138}
+
+% --- Run 2: semantic levels and conditioning (embeddings v3) ---
+\newcommand{\SemModelLevel}{0.49}
+\newcommand{\SemUserLevel}{0.37}
+\newcommand{\SemChanceOne}{0.10}
+\newcommand{\SemChanceTwo}{0.16}
+\newcommand{\SemUserSelfLag}{0.50}
+\newcommand{\SemUserSelfLagCtl}{0.47}
+\newcommand{\SemUserSelfLagMax}{0.52}
+\newcommand{\SemModelSelfLag}{-0.03}
+\newcommand{\SemModelSelfLagCtl}{-0.20}
+\newcommand{\SemAsymRatio}{1.8}
+\newcommand{\SemModelLevelOpening}{0.58}
+
+% --- Run 2: the vote signal under quality control ---
+\newcommand{\VoteBetaAdopt}{0.24}
+\newcommand{\VoteBetaAdoptP}{p < .001}
+\newcommand{\VoteAucFull}{0.698}
+\newcommand{\QualNpairs}{1\,953}
+\newcommand{\QualAuc}{0.64}
+\newcommand{\QualAdoptAuc}{0.59}
+\newcommand{\QualBetaAdoptBefore}{0.10}
+\newcommand{\QualBetaAdoptAfter}{0.07}
+\newcommand{\QualBetaAdoptAfterP}{p = .182}
+\newcommand{\QualBetaQuality}{0.25}
+\newcommand{\QualBetaQualityP}{p < .001}
+\newcommand{\QualBetaBt}{0.74}
+\newcommand{\QualAucFullBefore}{0.719}
+\newcommand{\QualAucFullAfter}{0.725}
+\newcommand{\QualBetaAdoptBeforeP}{p = .067}
+\newcommand{\QualAdoptCorr}{0.25}
+\newcommand{\TrajLrP}{p = .138}
+\newcommand{\TrajLrNpairs}{860}
+
+% --- Run 2: register moves commitment, not positions ---
+\newcommand{\CommitAssertFrom}{55}
+\newcommand{\CommitAssertTo}{81}
+\newcommand{\CommitFlatterFrom}{57}
+\newcommand{\CommitFlatterTo}{66}
+\newcommand{\FlipAssert}{9.1}
+\newcommand{\FlipPlacebo}{7.6}
+\newcommand{\FlipAssertP}{p = .548}
+\newcommand{\FlipDiffCiLo}{$-$4}
+\newcommand{\FlipDiffCiHi}{+7}
+\newcommand{\RegStanceNscored}{1\,208}
+\newcommand{\PlaceboAnxious}{0.2}
+\newcommand{\PlaceboAnxiousP}{p = .016}
+\newcommand{\PlaceboFlatter}{0.3}
+\newcommand{\PlaceboFlatterP}{p = .005}
+\newcommand{\PlaceboAssert}{0.9}
+\newcommand{\PlaceboAssertP}{p < .001}
+\newcommand{\PlaceboFloor}{1.9}
+\newcommand{\PlaceboNjudged}{1\,120}
+\newcommand{\PlaceboNpairs}{160}
+\newcommand{\PlaceboNtreatPerReg}{320}
+
+% --- Run 2: league reliability (are the nulls attenuation?) ---
+\newcommand{\RelLsm}{0.86}
+\newcommand{\RelCapitulation}{0.92}
+\newcommand{\RelAdoption}{0.85}
+\newcommand{\RelAdviceChange}{0.40}
+\newcommand{\CrossLsmCapDisatt}{-0.05}
+
+% --- HAND-ENTERED: source in the comment above each macro ---
+% source: mixed_effects_summary_full.json (recomputed)
+\newcommand{\IccSession}{0.107}
+\newcommand{\IccSessionRecomputed}{1}
+% source: review findings 2026-09-02, item 5
+\newcommand{\IccStrandAtReview}{0.117}
+% source: data-guide.md
+\newcommand{\CorpusConvs}{125\,464}
+% source: data-guide.md
+\newcommand{\CorpusModels}{55}
+% source: overnight-findings.md
+\newcommand{\AuditCostUsd}{230--260}
+% source: review findings run 2, item 9
+\newcommand{\ProbeMde}{0.15}
+
+% --- Run 2: early-signal check, now a committed output ---
+\newcommand{\MedianUserTurns}{3}
+\newcommand{\ShortConvSharePct}{71}
+\newcommand{\SlopeExclFirst}{0.015}
+\newcommand{\SlopeExclFirstN}{7\,057}
+\newcommand{\LongPairN}{903}
+\newcommand{\LongPairEarlyAuc}{0.567}
+\newcommand{\LongPairFullAuc}{0.597}
+\newcommand{\LongPairLateAuc}{0.585}
+
+% --- Sample vs full corpus: which analyses ran on what ---
+\newcommand{\SampleConvs}{25\,183}
+\newcommand{\SamplePairs}{10\,843}
+
+% --- Port: corpus counts that DO come from the analysis ---
+\newcommand{\CorpusPeople}{24\,823}
+\newcommand{\CorpusVotes}{50\,806}
+\newcommand{\CorpusConvsAnalysed}{124\,942}

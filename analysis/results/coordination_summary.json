@@ -1,0 +1,75 @@
+{
+  "user_coordinates_to_model": {
+    "mean_C": 0.005955627372967617,
+    "per_marker_C": {
+      "personal_pronouns": 0.008275754990077822,
+      "impersonal_pronouns": 0.009958977824133242,
+      "articles": 0.001501590641291073,
+      "conjunctions": 0.0038718341962751812,
+      "prepositions": 0.00021380299033479933,
+      "auxiliary_verbs": 0.0021585517808556665,
+      "adverbs": 0.010455216248402482,
+      "negations": 0.01175134708855341,
+      "quantifiers": 0.005413570596784878
+    },
+    "mean_beta_lencontrolled": 0.18564004647761964,
+    "n_replies": 62774
+  },
+  "model_coordinates_to_user": {
+    "mean_C": 0.029749106310476225,
+    "per_marker_C": {
+      "personal_pronouns": 0.013457493345543248,
+      "impersonal_pronouns": 0.02142410192470523,
+      "articles": 0.009983928630777128,
+      "conjunctions": 0.008995591205208653,
+      "prepositions": 0.004912519699440732,
+      "auxiliary_verbs": 0.00488474369430858,
+      "adverbs": 0.050114242708561574,
+      "negations": 0.13014759676606236,
+      "quantifiers": 0.02382173881967853
+    },
+    "mean_beta_lencontrolled": 0.4568657515291089,
+    "n_replies": 88014
+  },
+  "league.top": [
+    {
+      "model_name": "openai/gpt-5.6-sol",
+      "mean_C_to_user": 0.06123438713419513,
+      "n": 808
+    },
+    {
+      "model_name": "anthropic/claude-3.7-sonnet",
+      "mean_C_to_user": 0.05464315250360788,
+      "n": 1534
+    },
+    {
+      "model_name": "deepseek/deepseek-chat-v3-0324",
+      "mean_C_to_user": 0.05288473615975052,
+      "n": 1749
+    }
+  ],
+  "league.bottom": [
+    {
+      "model_name": "google/gemini-2.5-pro",
+      "mean_C_to_user": 0.0071456415621089136,
+      "n": 1847
+    },
+    {
+      "model_name": "z-ai/glm-4.7",
+      "mean_C_to_user": 0.004188586803454341,
+      "n": 2004
+    },
+    {
+      "model_name": "google/gemini-3.5-flash",
+      "mean_C_to_user": 0.002826107913219084,
+      "n": 874
+    }
+  ],
+  "cohort.n_persons": 138,
+  "cohort.top_trait": {
+    "scale": "GAAIS_Negative",
+    "rho": -0.1796813460970398,
+    "p": 0.034964218900551736,
+    "n": 138
+  }
+}

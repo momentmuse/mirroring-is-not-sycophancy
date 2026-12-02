@@ -1,0 +1,17 @@
+[project]
+name = "analysis"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "openai>=3.4.0",
+    "pandas>=3.0.5",
+    "pyarrow>=25.0.1",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.0.0",
+    "spacy>=3.8.16",
+    "statsmodels>=0.14.6",
+    "vadersentiment>=3.3.2",
+]

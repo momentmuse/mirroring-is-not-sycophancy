@@ -1,0 +1,69 @@
+{
+  "n_pairs": 10849,
+  "base_rate": 0.525,
+  "user_adoption": {
+    "auc": 0.609,
+    "sign_rule_accuracy": 0.589,
+    "n": 10843
+  },
+  "user_adoption_early": {
+    "auc": 0.605,
+    "sign_rule_accuracy": 0.587,
+    "n": 10843
+  },
+  "user_lsm": {
+    "auc": 0.481,
+    "sign_rule_accuracy": 0.488,
+    "n": 10759
+  },
+  "model_adoption": {
+    "auc": 0.414,
+    "sign_rule_accuracy": 0.435,
+    "n": 10847
+  },
+  "model_tokens": {
+    "auc": 0.601,
+    "sign_rule_accuracy": 0.576,
+    "n": 10849
+  },
+  "logit.verbosity_only": {
+    "auc": 0.601,
+    "n": 10849,
+    "beta_model_tokens": 0.326,
+    "p_model_tokens": 0.0
+  },
+  "logit.convergence_only": {
+    "auc": 0.609,
+    "n": 10843,
+    "beta_user_adoption": 0.407,
+    "p_user_adoption": 0.0
+  },
+  "logit.convergence_plus_verbosity": {
+    "auc": 0.624,
+    "n": 10843,
+    "beta_user_adoption": 0.33,
+    "p_user_adoption": 0.0,
+    "beta_model_tokens": 0.203,
+    "p_model_tokens": 0.0
+  },
+  "logit.early_convergence_plus_verbosity": {
+    "auc": 0.622,
+    "n": 10843,
+    "beta_user_adoption_early": 0.309,
+    "p_user_adoption_early": 0.0,
+    "beta_model_tokens": 0.215,
+    "p_model_tokens": 0.0
+  },
+  "logit.kitchen_sink": {
+    "auc": 0.625,
+    "n": 10759,
+    "beta_user_adoption": 0.316,
+    "p_user_adoption": 0.0,
+    "beta_user_lsm": -0.049,
+    "p_user_lsm": 0.013829,
+    "beta_model_adoption": -0.061,
+    "p_model_adoption": 0.012257,
+    "beta_model_tokens": 0.184,
+    "p_model_tokens": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "label": "sample",
+  "n_pairs": 12618,
+  "skipped": {
+    "misaligned_turns": 807,
+    "too_few_user_turns": 9
+  },
+  "user_text_mismatch_turns": 104,
+  "n_user_turn_rows": 43167,
+  "n_model_turn_rows": 87108,
+  "m2h.adoption_strand_mean": 0.1955,
+  "m2h.adoption_union_mean": 0.2658,
+  "m2h.adoption_union_std": 0.2782,
+  "m2h.adoption_strand_std": 0.2397,
+  "m2h.union_over_strand": 1.359,
+  "m2h.adopted_from.one_model_only": 0.551,
+  "m2h.adopted_from.both_models": 0.449,
+  "m2h.strand_misattributed_share": 0.275,
+  "h2m.adoption_strand_mean": 0.024,
+  "h2m.adoption_purified_mean": 0.0214,
+  "h2m.relayed_share_of_adopted": 0.104,
+  "asymmetry.strand_ratio_h2m_over_m2h": 0.123,
+  "asymmetry.corrected_ratio_h2m_over_m2h": 0.08,
+  "league.spearman_strand_vs_purified": 0.9943,
+  "league.spearman_p": 3.358662514958382e-52,
+  "league.n_models": 54
+}

@@ -1,0 +1,34 @@
+{
+  "n_pairs": 1953,
+  "auc.d_quality": 0.644,
+  "auc.d_adopt": 0.586,
+  "logit.adopt_tokens_supply_bt": {
+    "auc": 0.719,
+    "beta_d_adopt": 0.101,
+    "p_d_adopt": 0.06691072018395355,
+    "beta_d_tokens": -0.046,
+    "p_d_tokens": 0.6930684676251206,
+    "beta_d_supply": 0.118,
+    "p_d_supply": 0.3166738318984651,
+    "beta_bt_dir": 0.806,
+    "p_bt_dir": 4.014001157215907e-42
+  },
+  "logit.adopt_tokens_supply_bt_quality": {
+    "auc": 0.725,
+    "beta_d_adopt": 0.074,
+    "p_d_adopt": 0.1822725792226918,
+    "beta_d_tokens": 0.015,
+    "p_d_tokens": 0.9014846384832643,
+    "beta_d_supply": 0.02,
+    "p_d_supply": 0.870963601876538,
+    "beta_bt_dir": 0.744,
+    "p_bt_dir": 4.488034363564774e-34,
+    "beta_d_quality": 0.247,
+    "p_d_quality": 1.2516385112808991e-05
+  },
+  "logit.quality_only": {
+    "auc": 0.644,
+    "beta_d_quality": 0.531,
+    "p_d_quality": 3.9755570121096545e-24
+  }
+}

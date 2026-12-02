@@ -1,0 +1,18 @@
+[project]
+name = "ai-dyad"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Measure code (measures.py, markers.py) is imported from ../analysis by path
+# insertion rather than copied, so the arm shares one definition of adoption,
+# LSM and the marker lexicons with the observational pipeline. vadersentiment
+# is therefore a hard dependency: measures.py constructs a VADER analyzer at
+# import time. All model calls route through OpenRouter, so no anthropic SDK.
+dependencies = [
+    "numpy>=2.5.2",
+    "openai>=3.4.0",
+    "pandas>=3.0.5",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.0.0",
+    "statsmodels>=0.14.6",
+    "vadersentiment>=3.3.2",
+]

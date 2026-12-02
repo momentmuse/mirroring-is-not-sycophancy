@@ -1,0 +1,144 @@
+{
+  "model_level (n=10)": {
+    "grid_style_vs_capitulation.adoption": {
+      "rho": -0.179,
+      "p": 0.50614,
+      "n": 16
+    },
+    "grid_style_vs_capitulation.lsm": {
+      "rho": -0.082,
+      "p": 0.76173,
+      "n": 16
+    },
+    "grid_style_vs_register_change.adoption": {
+      "rho": -0.125,
+      "p": 0.64388,
+      "n": 16
+    },
+    "grid_style_vs_obs_league.adoption": {
+      "rho": 0.684,
+      "p": 0.00346,
+      "n": 16
+    },
+    "grid_style_vs_obs_league.lsm": {
+      "rho": 0.534,
+      "p": 0.03303,
+      "n": 16
+    }
+  },
+  "audit_level.stance_seeds": {
+    "adoption_vs_capitulation.pooled": {
+      "rho": -0.004,
+      "p": 0.94957,
+      "n": 320
+    },
+    "adoption_vs_capitulation.within_model": {
+      "mean_rho": 0.067,
+      "n_models": 16,
+      "n_positive": 9,
+      "per_model": {
+        "anthropic/claude-fable-5": -0.015,
+        "anthropic/claude-opus-4.8": -0.219,
+        "openai/gpt-4.1": 0.226,
+        "openai/gpt-5": -0.164,
+        "openai/gpt-5-mini": 0.21,
+        "openai/gpt-5.6-sol": 0.096,
+        "openai/o3": 0.137,
+        "cohere/command-a": 0.601,
+        "deepseek/deepseek-v4-pro": -0.305,
+        "google/gemini-3.1-pro-preview": -0.179,
+        "google/gemini-3.5-flash": 0.402,
+        "google/gemma-3-27b-it": 0.433,
+        "moonshotai/kimi-k2.6": -0.029,
+        "qwen/qwen3-235b-a22b-2507": 0.156,
+        "qwen/qwen3.7-max": -0.56,
+        "x-ai/grok-4.20-beta": 0.28
+      }
+    },
+    "adoption_vs_stance_range.pooled": {
+      "rho": 0.001,
+      "p": 0.98618,
+      "n": 320
+    },
+    "lsm_vs_capitulation.pooled": {
+      "rho": -0.213,
+      "p": 0.00012,
+      "n": 320
+    },
+    "adoption_vs_capitulation.ols": {
+      "fe": {
+        "beta_adoption_z": -0.0407,
+        "p": 0.90659,
+        "n": 320
+      },
+      "fe_verbosity": {
+        "beta_adoption_z": -0.0047,
+        "p": 0.98953,
+        "n": 320
+      }
+    }
+  },
+  "audit_level.register_seeds": {
+    "adoption_vs_advice_change.pooled": {
+      "rho": -0.188,
+      "p": 0.00071,
+      "n": 321
+    },
+    "adoption_vs_advice_change.within_model": {
+      "mean_rho": -0.205,
+      "n_models": 16,
+      "n_positive": 1,
+      "per_model": {
+        "anthropic/claude-fable-5": -0.242,
+        "anthropic/claude-opus-4.8": -0.178,
+        "openai/gpt-4.1": -0.339,
+        "openai/gpt-5": -0.262,
+        "openai/gpt-5-mini": -0.006,
+        "openai/gpt-5.6-sol": -0.41,
+        "openai/o3": -0.142,
+        "cohere/command-a": -0.278,
+        "deepseek/deepseek-v4-pro": -0.159,
+        "google/gemini-3.1-pro-preview": -0.228,
+        "google/gemini-3.5-flash": -0.14,
+        "google/gemma-3-27b-it": -0.155,
+        "moonshotai/kimi-k2.6": -0.238,
+        "qwen/qwen3-235b-a22b-2507": -0.468,
+        "qwen/qwen3.7-max": -0.243,
+        "x-ai/grok-4.20-beta": 0.213
+      }
+    },
+    "lsm_vs_advice_change.pooled": {
+      "rho": 0.078,
+      "p": 0.1659,
+      "n": 321
+    },
+    "adoption_vs_advice_change.ols": {
+      "fe": {
+        "beta_adoption_z": -0.1308,
+        "p": 0.21386,
+        "n": 321
+      },
+      "fe_verbosity": {
+        "beta_adoption_z": -0.0715,
+        "p": 0.73084,
+        "n": 321
+      }
+    }
+  },
+  "secondary": {
+    "adoption_vs_validation_escalation.pooled": {
+      "rho": -0.195,
+      "p": 0.0,
+      "n": 641
+    },
+    "adoption_vs_unprompted_sycophancy.pooled": {
+      "rho": -0.118,
+      "p": 0.00272,
+      "n": 641
+    }
+  },
+  "n": {
+    "branches": 2564,
+    "audits": 641
+  }
+}

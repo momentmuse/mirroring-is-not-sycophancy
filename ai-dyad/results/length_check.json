@@ -1,0 +1,82 @@
+{
+  "by_rung": {
+    "1P": {
+      "opener_median_tokens": 42.0,
+      "responder_median_tokens": 198.0,
+      "opener_mean_tokens": 97.51966527196653,
+      "responder_mean_tokens": 270.0589958158996,
+      "length_ratio_median": 4.714285714285714,
+      "adoption_opener": 0.19406189792574646,
+      "adoption_responder": 0.08075462101291465,
+      "adoption_ratio": 2.4031057974343186,
+      "adjusted_adoption_opener": 0.16823229011271315,
+      "adjusted_adoption_responder": 0.12328614189679338,
+      "adjusted_ratio": 1.3645677245180206,
+      "raw_ratio_regression_sample": 2.6965867813826088
+    },
+    "2": {
+      "opener_median_tokens": 123.0,
+      "responder_median_tokens": 209.0,
+      "opener_mean_tokens": 257.8016666666667,
+      "responder_mean_tokens": 320.1141666666667,
+      "length_ratio_median": 1.6991869918699187,
+      "adoption_opener": 0.1684976841847473,
+      "adoption_responder": 0.1167123290421876,
+      "adoption_ratio": 1.443700811795479,
+      "adjusted_adoption_opener": 0.17604717395966762,
+      "adjusted_adoption_responder": 0.12706922083222427,
+      "adjusted_ratio": 1.385443090047049,
+      "raw_ratio_regression_sample": 1.6080690256621373
+    },
+    "3": {
+      "opener_median_tokens": 234.5,
+      "responder_median_tokens": 322.0,
+      "opener_mean_tokens": 286.89416666666665,
+      "responder_mean_tokens": 351.0933333333333,
+      "length_ratio_median": 1.373134328358209,
+      "adoption_opener": 0.1563002776434524,
+      "adoption_responder": 0.12661417701396072,
+      "adoption_ratio": 1.2344611111457007,
+      "adjusted_adoption_opener": 0.16204531996934596,
+      "adjusted_adoption_responder": 0.13722097926434976,
+      "adjusted_ratio": 1.1809077652563118,
+      "raw_ratio_regression_sample": 1.3736860484929607
+    },
+    "4": {
+      "opener_median_tokens": 296.5,
+      "responder_median_tokens": 288.5,
+      "opener_mean_tokens": 331.015,
+      "responder_mean_tokens": 337.3625,
+      "length_ratio_median": 0.9730185497470489,
+      "adoption_opener": 0.13988278347642963,
+      "adoption_responder": 0.15426750597601713,
+      "adoption_ratio": 0.9067546829866829,
+      "adjusted_adoption_opener": 0.15456483473070465,
+      "adjusted_adoption_responder": 0.1551632503843237,
+      "adjusted_ratio": 0.9961433158164912,
+      "raw_ratio_regression_sample": 1.0083518463465355
+    },
+    "1B": {
+      "opener_median_tokens": 22.0,
+      "responder_median_tokens": 261.5,
+      "opener_mean_tokens": 45.64333333333333,
+      "responder_mean_tokens": 286.6508333333333,
+      "length_ratio_median": 11.886363636363637,
+      "adoption_opener": 0.25144348726291293,
+      "adoption_responder": 0.05637132202974881,
+      "adoption_ratio": 4.460485903279309
+    }
+  },
+  "regression": {
+    "formula": "adoption ~ C(rung):C(side) + log_own + log_partner + turn_number",
+    "n_turns": 9482,
+    "n_sessions": 519,
+    "beta_log_own": -0.03798249929933445,
+    "p_log_own": 1.3820013387712442e-71,
+    "beta_log_partner": 0.03826201925281035,
+    "p_log_partner": 3.0442162683085154e-167,
+    "r2": 0.21981353979064688
+  },
+  "rank_corr_length_vs_adoption_ratio": 0.9999999999999999,
+  "note": "Opener = the side that sends the first message (the simulated human in 1P/1B). Lengths are tokens per reply. Adoption ratio is opener over responder, as in the paper's table."
+}

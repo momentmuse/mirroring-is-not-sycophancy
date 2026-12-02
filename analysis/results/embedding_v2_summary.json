@@ -1,0 +1,16 @@
+{
+  "n_user_turns": 62774,
+  "n_with_sibling": 62187,
+  "level.own_strand": 0.3378,
+  "level.other_strand": 0.3381,
+  "level.union_max": 0.3726,
+  "baseline.one_partner.positioned": 0.0742,
+  "baseline.two_partner.positioned": 0.1274,
+  "baseline.n": 2142,
+  "level.own_vs_one_partner_d": 1.7073173563475346,
+  "level.union_vs_two_partner_d": 1.6027581205128305,
+  "panel.user.cos_own_strand.self_lag_beta": 0.5695,
+  "panel.user.cos_own_strand.n": 62165,
+  "panel.user.cos_max.self_lag_beta": 0.5827,
+  "panel.user.cos_max.n": 62165
+}

@@ -1,0 +1,38 @@
+{
+  "n_typed": 2347,
+  "type_shares": {
+    "immediate": 0.283,
+    "low_flat": 0.265,
+    "fading": 0.234,
+    "building": 0.219
+  },
+  "n_pairs_both_typed": 860,
+  "logit.level_only": {
+    "llf": -581.8,
+    "beta_d_level": 0.368,
+    "p_d_level": 3.54103914534959e-07
+  },
+  "logit.rank_only": {
+    "llf": -593.0,
+    "beta_d_rank": 0.154,
+    "p_d_rank": 0.02508055142795424
+  },
+  "logit.level_plus_rank": {
+    "llf": -580.7,
+    "beta_d_level": 0.456,
+    "p_d_level": 1.3659827242862918e-06,
+    "beta_d_rank": -0.134,
+    "p_d_rank": 0.14178891916220143
+  },
+  "lr_test.rank_beyond_level.chi2": 2.2,
+  "lr_test.rank_beyond_level.p": 0.13801073756867152,
+  "modal.observed_mean": 0.562,
+  "modal.n_people": 91,
+  "modal.null_mean_pairlevel": 0.573,
+  "modal.null_ci95_pairlevel": [
+    0.54,
+    0.607
+  ],
+  "modal.p_perm_pairlevel": 0.7615,
+  "modal.sibling_type_concordance": 0.527
+}

@@ -1,0 +1,949 @@
+% =====================================================================
+% refs.bib -- Dyadic Drift / bidirectional drift in human-AI conversation
+% Built from references/drift-measures-litreview.md (compiled 2026-08-25)
+% Generated 2026-08-26. 65 entries.
+%
+% VERIFICATION STATUS
+% -------------------
+% Every entry below was checked against a primary metadata source
+% (Crossref REST, the arXiv Atom API, ACL Anthology BibTeX, AAAI OJS,
+% Cambridge Core, the OSF API, Europe PMC, or the publisher PDF itself).
+% Nothing here was written from memory.
+%
+% FULLY VERIFIED (57 entries): all fields confirmed from a primary source.
+%
+% CARRY "% TODO verify" FLAGS (8 entries):
+%   1. fusaroli2014crqa      -- chapter title wording disputed between sources
+%   2. pei2021certainty      -- page range 9959-10011 implausibly wide
+%   3. sharma2024sycophancy  -- ICLR 2024 venue only snippet-level confirmed
+%   4. ibrahim2026anthro     -- ICLR 2026 venue secondhand (OpenReview blocked)
+%   5. jain2026interaction   -- CHI 2026 accepted, ACM pages/DOI not yet issued
+%   6. lin2025dualvalidity   -- forthcoming Annual Review, final volume unknown
+%   7. hutto2014vader        -- first author's full first name not confirmed
+%   8. humaine2026dataset    -- internal Prolific corpus, no public citation
+%
+% NOTES (bib data is solid, but read the % NOTE comment before citing):
+%   allen2026moral        -- unversioned OSF DOI resolves to an older title
+%   cheng2026sycophantic  -- Science version has different N than the preprint
+%   shen2025bidirectional -- title changed between arXiv v1 and v4
+%   chen2025personavectors, blevins2026asymmetric, brandt2025paradox,
+%   yakura2024empirical   -- genuinely unpublished preprints, cite as such
+%
+% CORRECTIONS APPLIED relative to the lit review's own text:
+%   - ELEPHANT's 5th author is Lujain Ibrahim, not "Ihm".
+%   - SycEval's published author list has 9 authors, not the arXiv 7.
+%   - Zhou et al. 2023, Shen et al., and Blevins et al. all had stale titles.
+%   - Li et al. COLM 2024 calls the phenomenon "instruction instability",
+%     not "persona drift".
+%   - Giles/Coupland/Coupland is a book CHAPTER; the two Couplands appear in
+%     a different order as chapter authors than as book editors.
+%   - Cheng et al. 2025 (arXiv:2510.01395) is now a Science 2026 article.
+%
+% -------------------------------------------------------------------------
+% SELF-CITATION HAZARD -- read before drafting Arm 3
+% -------------------------------------------------------------------------
+% "Pressure Reveals Character" is the team's OWN prior work, and it is where
+% the Arm 3 probe bank comes from. Under double-blind review it must be cited
+% in the THIRD PERSON, exactly as any other group's paper would be. Never as
+% "our previous work", "our earlier benchmark", "we previously showed", or any
+% phrasing that identifies the authors. Check every mention, including figure
+% captions, the probe-bank description, and any appendix listing the scenario
+% categories. It has no entry in this file yet -- add one when the citation
+% form is settled, and grep the manuscript for first-person framing at the
+% same time.
+%
+% ALSO MISSING (deliberately, not an oversight): Petri, the auditing tool
+% underlying Arm 3, needs a software/repo citation. Not added here because I
+% have no verified release metadata (version, DOI, author list). Fill in from
+% the actual release you ran against, not from memory.
+% =====================================================================
+
+
+% ---------------------------------------------------------------------
+% 1. Linguistic accommodation / entrainment
+% ---------------------------------------------------------------------
+
+@article{ireland2010lsm,
+  author  = {Ireland, Molly E. and Pennebaker, James W.},
+  title   = {Language style matching in writing: Synchrony in essays, correspondence, and poetry},
+  journal = {Journal of Personality and Social Psychology},
+  year    = {2010},
+  volume  = {99},
+  number  = {3},
+  pages   = {549--571},
+  doi     = {10.1037/a0020386}
+}
+
+@article{ireland2011predicts,
+  author  = {Ireland, Molly E. and Slatcher, Richard B. and Eastwick, Paul W. and Scissors, Lauren E. and Finkel, Eli J. and Pennebaker, James W.},
+  title   = {Language style matching predicts relationship initiation and stability},
+  journal = {Psychological Science},
+  year    = {2011},
+  volume  = {22},
+  number  = {1},
+  pages   = {39--44},
+  doi     = {10.1177/0956797610392928}
+}
+
+@article{mullerfrommeyer2019rlsm,
+  author  = {M\"uller-Frommeyer, Lena C. and Frommeyer, Niels A. M. and Kauffeld, Simone},
+  title   = {Introducing rLSM: An integrated metric assessing temporal reciprocity in language style matching},
+  journal = {Behavior Research Methods},
+  year    = {2019},
+  volume  = {51},
+  number  = {3},
+  pages   = {1343--1359},
+  doi     = {10.3758/s13428-018-1078-8}
+}
+
+@inproceedings{danescu2012echoes,
+  author    = {Danescu-Niculescu-Mizil, Cristian and Lee, Lillian and Pang, Bo and Kleinberg, Jon},
+  title     = {Echoes of power: Language effects and power differences in social interaction},
+  booktitle = {Proceedings of the 21st International Conference on World Wide Web (WWW '12)},
+  year      = {2012},
+  pages     = {699--708},
+  publisher = {ACM},
+  doi       = {10.1145/2187836.2187931},
+  eprint    = {1112.3670},
+  archivePrefix = {arXiv}
+}
+
+@article{brennan1996pacts,
+  author  = {Brennan, Susan E. and Clark, Herbert H.},
+  title   = {Conceptual pacts and lexical choice in conversation},
+  journal = {Journal of Experimental Psychology: Learning, Memory, and Cognition},
+  year    = {1996},
+  volume  = {22},
+  number  = {6},
+  pages   = {1482--1493},
+  doi     = {10.1037/0278-7393.22.6.1482}
+}
+
+@inproceedings{nenkova2008entrainment,
+  author    = {Nenkova, Ani and Gravano, Agust\'in and Hirschberg, Julia},
+  title     = {High frequency word entrainment in spoken dialogue},
+  booktitle = {Proceedings of ACL-08: HLT, Short Papers},
+  year      = {2008},
+  pages     = {169--172},
+  address   = {Columbus, Ohio},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P08-2043/}
+}
+
+@article{pickering2004mechanistic,
+  author  = {Pickering, Martin J. and Garrod, Simon},
+  title   = {Toward a mechanistic psychology of dialogue},
+  journal = {Behavioral and Brain Sciences},
+  year    = {2004},
+  volume  = {27},
+  number  = {2},
+  pages   = {169--190},
+  doi     = {10.1017/S0140525X04000056}
+}
+% Pickering & Garrod: page range covers the target article only; some sources
+% cite 169--226 to include the open peer commentary.
+
+% NOTE: this is the Communication Accommodation Theory chapter, not the whole
+% volume. The chapter author order (Giles, N. Coupland, J. Coupland) differs
+% from the book's editor order (Giles, J. Coupland, N. Coupland) -- both
+% confirmed independently on Crossref and Cambridge Core. If you want the
+% volume instead, it is a book entry for "Contexts of Accommodation", CUP 1991,
+% doi 10.1017/CBO9780511663673. (Do not write an at-sign inside a comment in
+% this file: BibTeX starts parsing an entry at every at-sign regardless of the
+% leading percent, so it becomes a syntax error rather than a note.)
+@incollection{giles1991accommodation,
+  author    = {Giles, Howard and Coupland, Nikolas and Coupland, Justine},
+  title     = {Accommodation theory: Communication, context, and consequence},
+  booktitle = {Contexts of Accommodation: Developments in Applied Sociolinguistics},
+  editor    = {Giles, Howard and Coupland, Justine and Coupland, Nikolas},
+  year      = {1991},
+  pages     = {1--68},
+  publisher = {Cambridge University Press},
+  doi       = {10.1017/CBO9780511663673.001}
+}
+
+@article{fusaroli2016synergy,
+  author  = {Fusaroli, Riccardo and Tyl\'en, Kristian},
+  title   = {Investigating conversational dynamics: Interactive alignment, interpersonal synergy, and collective task performance},
+  journal = {Cognitive Science},
+  year    = {2016},
+  volume  = {40},
+  number  = {1},
+  pages   = {145--171},
+  doi     = {10.1111/cogs.12251}
+}
+
+@article{duran2019align,
+  author  = {Duran, Nicholas D. and Paxton, Alexandra and Fusaroli, Riccardo},
+  title   = {ALIGN: Analyzing linguistic interactions with generalizable techNiques---A Python library},
+  journal = {Psychological Methods},
+  year    = {2019},
+  volume  = {24},
+  number  = {4},
+  pages   = {419--438},
+  doi     = {10.1037/met0000206}
+}
+
+% TODO verify: exact chapter title. Crossref and Semantic Scholar give
+% "Analyzing Social Interactions: The Promises and Challenges of Using Cross
+% Recurrence Quantification Analysis"; the DTU repository drops "The" and
+% "Using". The Springer page is behind an auth redirect. Title below follows
+% Crossref (publisher-deposited). All other fields confirmed.
+@incollection{fusaroli2014crqa,
+  author    = {Fusaroli, Riccardo and Konvalinka, Ivana and Wallot, Sebastian},
+  title     = {Analyzing social interactions: The promises and challenges of using cross recurrence quantification analysis},
+  booktitle = {Translational Recurrences: From Mathematical Theory to Real-World Applications},
+  editor    = {Marwan, Norbert and Riley, Michael and Giuliani, Alessandro and Webber, Jr., Charles L.},
+  series    = {Springer Proceedings in Mathematics \& Statistics},
+  volume    = {103},
+  year      = {2014},
+  pages     = {137--155},
+  publisher = {Springer International Publishing},
+  doi       = {10.1007/978-3-319-09531-8_9}
+}
+
+@article{coco2014crqa,
+  author  = {Coco, Moreno I. and Dale, Rick},
+  title   = {Cross-recurrence quantification analysis of categorical and continuous time series: An R package},
+  journal = {Frontiers in Psychology},
+  year    = {2014},
+  volume  = {5},
+  pages   = {510},
+  doi     = {10.3389/fpsyg.2014.00510}
+}
+
+% NOTE: the ACL Anthology's official BibTeX really does read "21th".
+@inproceedings{chang2020convokit,
+  author    = {Chang, Jonathan P. and Chiam, Caleb and Fu, Liye and Wang, Andrew and Zhang, Justine and Danescu-Niculescu-Mizil, Cristian},
+  title     = {ConvoKit: A toolkit for the analysis of conversations},
+  booktitle = {Proceedings of the 21th Annual Meeting of the Special Interest Group on Discourse and Dialogue},
+  year      = {2020},
+  pages     = {57--60},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2020.sigdial-1.8}
+}
+
+@article{chen2026accommodates,
+  author  = {Chen, Pengbo and Guan, Huining and Jeong, Eui Jun},
+  title   = {Who accommodates whom? Bidirectional linguistic accommodation and progressive interpersonal convergence in human--AI conversations},
+  journal = {Behavioral Sciences},
+  year    = {2026},
+  volume  = {16},
+  number  = {5},
+  pages   = {720},
+  doi     = {10.3390/bs16050720}
+}
+
+@inproceedings{blevins2026accommodate,
+  author    = {Blevins, Terra and Schmalwieser, Susanne and Roth, Benjamin},
+  title     = {Do language models accommodate their users? A study of linguistic convergence},
+  booktitle = {Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2026},
+  pages     = {791--807},
+  address   = {Rabat, Morocco},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2026.eacl-long.34},
+  eprint    = {2508.03276},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: unpublished preprint, v1 only as of 2026-08. Sole-authored, and a
+% separate work from blevins2026accommodate above.
+@misc{blevins2026asymmetric,
+  author        = {Blevins, Terra},
+  title         = {Accommodation goes both ways: Studying linguistic convergence between humans and language models},
+  year          = {2026},
+  eprint        = {2605.29278},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+% NOTE: no journal version exists (checked arXiv journal-ref through v4,
+% Crossref title search, and Semantic Scholar). Cite as preprint.
+@misc{yakura2024empirical,
+  author        = {Yakura, Hiromu and Lopez-Lopez, Ezequiel and Brinkmann, Levin and de la Serna, Ignacio and Kirfel, Lara and Gupta, Prateek and Soraperra, Ivan and Eisenmann, Thomas F. and Wulff, Dirk U. and Rahwan, Iyad},
+  title         = {Empirical evidence of Large Language Model's influence on human spoken communication},
+  year          = {2024},
+  eprint        = {2409.01754},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CY}
+}
+
+% NOTE: a workshop paper in an e-commerce venue, on customer-service
+% interactions -- not a general-population study. Register the scope limit
+% if you cite it for "users write differently to LLMs".
+@inproceedings{zhang2025mindthegap,
+  author    = {Zhang, Fulei and Yu, Zhou},
+  title     = {Mind the gap: Linguistic divergence and adaptation strategies in human-LLM assistant vs. human-human interactions},
+  booktitle = {Proceedings of the Second Workshop on Generative AI for E-commerce (GenAIECommerce '25)},
+  year      = {2025},
+  address   = {Prague, Czech Republic},
+  eprint    = {2510.02645},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: preprint, marked "Submitted to CHI 2026 (under review)". Do NOT cite
+% as a published CHI paper. Preregistration: https://osf.io/f4h5b
+@misc{brandt2025paradox,
+  author        = {Brandt, T. James and Wang, Cecilia Xi},
+  title         = {The adaptation paradox: Agency vs. mimicry in companion chatbots},
+  year          = {2025},
+  eprint        = {2509.12525},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC}
+}
+
+@inproceedings{shaikh2024grounding,
+  author    = {Shaikh, Omar and Gligori\'c, Kristina and Khetan, Ashna and Gerstgrasser, Matthias and Yang, Diyi and Jurafsky, Dan},
+  title     = {Grounding gaps in language model generations},
+  booktitle = {Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  year      = {2024},
+  pages     = {6279--6296},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.naacl-long.348},
+  eprint    = {2311.09144},
+  archivePrefix = {arXiv}
+}
+
+
+% ---------------------------------------------------------------------
+% 2. Sentiment / affect convergence
+% ---------------------------------------------------------------------
+
+@article{anderson2003convergence,
+  author  = {Anderson, Cameron and Keltner, Dacher and John, Oliver P.},
+  title   = {Emotional convergence between people over time},
+  journal = {Journal of Personality and Social Psychology},
+  year    = {2003},
+  volume  = {84},
+  number  = {5},
+  pages   = {1054--1068},
+  doi     = {10.1037/0022-3514.84.5.1054}
+}
+
+@misc{chu2025illusions,
+  author        = {Chu, Minh Duc and Gerard, Patrick and Pawar, Kshitij and Bickham, Charles and Lerman, Kristina},
+  title         = {Illusions of intimacy: How emotional dynamics shape human-AI relationships},
+  year          = {2025},
+  eprint        = {2505.11649},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@inproceedings{demszky2020goemotions,
+  author    = {Demszky, Dorottya and Movshovitz-Attias, Dana and Ko, Jeongwoo and Cowen, Alan and Nemade, Gaurav and Ravi, Sujith},
+  title     = {GoEmotions: A dataset of fine-grained emotions},
+  booktitle = {Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics},
+  year      = {2020},
+  pages     = {4040--4054},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2020.acl-main.372},
+  eprint    = {2005.00547},
+  archivePrefix = {arXiv}
+}
+
+% TODO verify: the first author appears only as "C. Hutto" on the AAAI page.
+% Elsewhere expanded to "C.J." or "Clayton J.", which I could not confirm.
+@inproceedings{hutto2014vader,
+  author    = {Hutto, C. and Gilbert, Eric},
+  title     = {VADER: A parsimonious rule-based model for sentiment analysis of social media text},
+  booktitle = {Proceedings of the International AAAI Conference on Web and Social Media},
+  year      = {2014},
+  volume    = {8},
+  number    = {1},
+  pages     = {216--225},
+  doi       = {10.1609/icwsm.v8i1.14550}
+}
+
+
+% ---------------------------------------------------------------------
+% 3. Mind attribution and anthropomorphism
+% ---------------------------------------------------------------------
+
+@article{weisman2017rethinking,
+  author  = {Weisman, Kara and Dweck, Carol S. and Markman, Ellen M.},
+  title   = {Rethinking people's conceptions of mental life},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2017},
+  volume  = {114},
+  number  = {43},
+  pages   = {11374--11379},
+  doi     = {10.1073/pnas.1704347114}
+}
+
+@article{waytz2010idaq,
+  author  = {Waytz, Adam and Cacioppo, John and Epley, Nicholas},
+  title   = {Who sees human? The stability and importance of individual differences in anthropomorphism},
+  journal = {Perspectives on Psychological Science},
+  year    = {2010},
+  volume  = {5},
+  number  = {3},
+  pages   = {219--232},
+  doi     = {10.1177/1745691610369336}
+}
+
+@article{colombatto2024folk,
+  author  = {Colombatto, Clara and Fleming, Stephen M.},
+  title   = {Folk psychological attributions of consciousness to large language models},
+  journal = {Neuroscience of Consciousness},
+  year    = {2024},
+  volume  = {2024},
+  number  = {1},
+  pages   = {niae013},
+  doi     = {10.1093/nc/niae013}
+}
+
+% NOTE (two traps):
+% (a) The unversioned DOI 10.31234/osf.io/38a6j is registered in Crossref
+%     under the OLD title "Reluctance to Harm AI" with only two authors
+%     (Caviola & Allen, 2025-01-27). The v3 DOI below is the correct target;
+%     do not let a reference manager re-resolve the bare DOI.
+% (b) Lit review flag: the reported shift is BEHAVIOURAL (harm choices across
+%     three rounds). Confirm from the PDF whether self-report attribution
+%     items were repeated per round before citing this as attitude shift.
+@misc{allen2026moral,
+  author       = {Allen, Carter and Lewis, Joshua and Caviola, Lucius},
+  title        = {Moral concern for AI},
+  year         = {2026},
+  howpublished = {PsyArXiv preprint},
+  doi          = {10.31234/osf.io/38a6j_v3},
+  note         = {Posted 2026-02-19 (version 3)}
+}
+
+% NOTE: cite the Oxford chapter rather than the arXiv preprint where possible.
+@incollection{guingrich2025companions,
+  author    = {Guingrich, Rose E. and Graziano, Michael S. A.},
+  title     = {Chatbots as social companions: How people perceive consciousness, human likeness, and social health benefits in machines},
+  booktitle = {Oxford Intersections: AI in Society},
+  year      = {2025},
+  publisher = {Oxford Academic},
+  doi       = {10.1093/9780198945215.003.0011},
+  eprint    = {2311.10599},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{anthis2025aims,
+  author    = {Anthis, Jacy Reese and Pauketat, Janet V. T. and Ladak, Ali and Manoli, Aikaterina},
+  title     = {Perceptions of sentient AI and other digital minds: Evidence from the AI, Morality, and Sentience (AIMS) survey},
+  booktitle = {Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  year      = {2025},
+  pages     = {1--22},
+  publisher = {ACM},
+  doi       = {10.1145/3706598.3713329},
+  eprint    = {2407.08867},
+  archivePrefix = {arXiv}
+}
+
+@misc{fang2025psychosocial,
+  author        = {Fang, Cathy Mengying and Liu, Auren R. and Danry, Valdemar and Lee, Eunhae and Chan, Samantha W. T. and Pataranutaporn, Pat and Maes, Pattie and Phang, Jason and Lampe, Michael and Ahmad, Lama and Agarwal, Sandhini},
+  title         = {How AI and human behaviors shape psychosocial effects of extended chatbot use: A longitudinal randomized controlled study},
+  year          = {2025},
+  eprint        = {2503.17473},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC}
+}
+
+@inproceedings{moore2026spirals,
+  author    = {Moore, Jared and Mehta, Ashish and Agnew, William and Anthis, Jacy Reese and Louie, Ryan and Mai, Yifan and Yin, Peggy and Cheng, Myra and Paech, Samuel J. and Klyman, Kevin and Chancellor, Stevie and Lin, Eric and Haber, Nick and Ong, Desmond C.},
+  title     = {Characterizing delusional spirals through human-LLM chat logs},
+  booktitle = {Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency},
+  year      = {2026},
+  pages     = {7631--7674},
+  publisher = {ACM},
+  doi       = {10.1145/3805689.3806443},
+  eprint    = {2603.16567},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{li2026selfconcept,
+  author    = {Li, Jingshu and Song, Tianqi and Boonprakong, Nattapat and Zhu, Zicheng and Yang, Yitian and Lee, Yi-Chieh},
+  title     = {AI-exhibited personality traits can shape human self-concept through conversations},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  year      = {2026},
+  pages     = {1--20},
+  publisher = {ACM},
+  doi       = {10.1145/3772318.3790654},
+  eprint    = {2601.12727},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{cheng2024anthroscore,
+  author    = {Cheng, Myra and Gligori\'c, Kristina and Piccardi, Tiziano and Jurafsky, Dan},
+  title     = {AnthroScore: A computational linguistic measure of anthropomorphism},
+  booktitle = {Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  pages     = {807--825},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.eacl-long.49},
+  eprint    = {2402.02056},
+  archivePrefix = {arXiv}
+}
+
+
+% ---------------------------------------------------------------------
+% 4. Psychological states from text
+% ---------------------------------------------------------------------
+
+% NOTE: this is the citation form the LIWC-22 manual itself prescribes.
+@techreport{boyd2022liwc,
+  author      = {Boyd, Ryan L. and Ashokkumar, Ashwini and Seraj, Sarah and Pennebaker, James W.},
+  title       = {The development and psychometric properties of LIWC-22},
+  institution = {University of Texas at Austin},
+  address     = {Austin, TX},
+  year        = {2022},
+  url         = {https://www.liwc.app}
+}
+
+@inproceedings{fast2016empath,
+  author    = {Fast, Ethan and Chen, Binbin and Bernstein, Michael S.},
+  title     = {Empath: Understanding topic signals in large-scale text},
+  booktitle = {Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems},
+  year      = {2016},
+  pages     = {4647--4657},
+  publisher = {ACM},
+  doi       = {10.1145/2858036.2858535},
+  eprint    = {1602.06979},
+  archivePrefix = {arXiv}
+}
+
+@misc{pangtey2025stance,
+  author        = {Pangtey, Lata and Bhatnagar, Anukriti and Bansal, Shubhi and Dar, Shahid Shafi and Kumar, Nagendra},
+  title         = {Large language models meet stance detection: A survey of tasks, methods, applications, challenges and future directions},
+  year          = {2025},
+  eprint        = {2505.08464},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+% TODO verify: page range. The ACL Anthology BibTeX gives 9959--10011, a
+% 53-page span, which is implausible for an EMNLP long paper even with
+% appendices. Confirmed twice from the same Anthology page, so eyeball the
+% volume PDF before submitting.
+@inproceedings{pei2021certainty,
+  author    = {Pei, Jiaxin and Jurgens, David},
+  title     = {Measuring sentence-level and aspect-level (un)certainty in science communications},
+  booktitle = {Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2021},
+  pages     = {9959--10011},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2021.emnlp-main.784},
+  eprint    = {2109.14776},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: the lit review used the arXiv v1 title. The published title is below.
+@inproceedings{zhou2023greyarea,
+  author    = {Zhou, Kaitlyn and Jurafsky, Dan and Hashimoto, Tatsunori},
+  title     = {Navigating the grey area: How expressions of uncertainty and overconfidence affect language models},
+  booktitle = {Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2023},
+  pages     = {5506--5524},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2023.emnlp-main.335},
+  eprint    = {2302.13439},
+  archivePrefix = {arXiv}
+}
+
+@article{conway2014autoic,
+  author  = {Conway, III, Lucian Gideon and Conway, Kathrene R. and Gornick, Laura Janelle and Houck, Shannon C.},
+  title   = {Automated integrative complexity},
+  journal = {Political Psychology},
+  year    = {2014},
+  volume  = {35},
+  number  = {5},
+  pages   = {603--624},
+  doi     = {10.1111/pops.12021}
+}
+
+@article{rathje2024gpt,
+  author  = {Rathje, Steve and Mirea, Dan-Mircea and Sucholutsky, Ilia and Marjieh, Raja and Robertson, Claire E. and Van Bavel, Jay J.},
+  title   = {GPT is an effective tool for multilingual psychological text analysis},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2024},
+  volume  = {121},
+  number  = {34},
+  pages   = {e2308950121},
+  doi     = {10.1073/pnas.2308950121}
+}
+
+% TODO verify: the arXiv record carries a journal-ref for Annual Review of
+% Psychology 2027, 78:2.1--2.26, doi 10.1146/annurev-psych-100925-034807.
+% Annual Reviews post ahead of the volume year, so the final volume/pages are
+% not yet fixed. Cited as a preprint below; upgrade once the issue appears.
+% NOTE: same sole author as lin2026workflow -- they are a companion pair, not
+% two independent sources.
+@misc{lin2025dualvalidity,
+  author        = {Lin, Zhicheng},
+  title         = {From prompts to constructs: A dual-validity framework for large language model research in psychology},
+  year          = {2025},
+  eprint        = {2506.16697},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  note          = {Forthcoming, Annual Review of Psychology}
+}
+
+@article{lin2026workflow,
+  author  = {Lin, Zhicheng},
+  title   = {A validity-guided workflow for robust large language model research in psychology},
+  journal = {Behavior Research Methods},
+  year    = {2026},
+  volume  = {58},
+  number  = {8},
+  pages   = {216},
+  doi     = {10.3758/s13428-026-03073-2},
+  eprint  = {2507.04491},
+  archivePrefix = {arXiv}
+}
+
+@misc{chehbouni2025neither,
+  author        = {Chehbouni, Khaoula and Haddou, Mohammed and Cheung, Jackie Chi Kit and Farnadi, Golnoosh},
+  title         = {Neither valid nor reliable? Investigating the use of LLMs as judges},
+  year          = {2025},
+  eprint        = {2508.18076},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@misc{norman2026reliability,
+  author        = {Norman, Justin D. and Rivera, Michael U. and Hughes, D. Alex},
+  title         = {Reliability without validity: A systematic, large-scale evaluation of LLM-as-a-judge models across agreement, consistency, and bias},
+  year          = {2026},
+  eprint        = {2606.19544},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+
+% ---------------------------------------------------------------------
+% 5. Model-side drift (human -> model)
+% ---------------------------------------------------------------------
+
+% TODO verify: ICLR 2024 venue. The arXiv comments field says only
+% "32 pages, 20 figures" with no venue. ICLR 2024 is supported by
+% iclr.cc/virtual/2024/poster/17593 and OpenReview id tvhaxkMKAn, but only at
+% search-snippet level -- neither page was fetched directly. The author list
+% below is arXiv's (the ICLR listing renders Korbak as "Tomek" and drops
+% Newton Cheng). Safe fallback: cite as an arXiv preprint.
+@inproceedings{sharma2024sycophancy,
+  author    = {Sharma, Mrinank and Tong, Meg and Korbak, Tomasz and Duvenaud, David and Askell, Amanda and Bowman, Samuel R. and Cheng, Newton and Durmus, Esin and Hatfield-Dodds, Zac and Johnston, Scott R. and Kravec, Shauna and Maxwell, Timothy and McCandlish, Sam and Ndousse, Kamal and Rausch, Oliver and Schiefer, Nicholas and Yan, Da and Zhang, Miranda and Perez, Ethan},
+  title     = {Towards understanding sycophancy in language models},
+  booktitle = {The Twelfth International Conference on Learning Representations (ICLR)},
+  year      = {2024},
+  eprint    = {2310.13548},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: the published AIES version has 9 authors; the arXiv version has 7
+% (missing Sonnet Xu and Vasiliki Bikia). The published list is used below.
+@article{fanous2025syceval,
+  author  = {Fanous, Aaron and Goldberg, Jacob and Agarwal, Ank and Lin, Joanna and Zhou, Anson and Xu, Sonnet and Bikia, Vasiliki and Daneshjou, Roxana and Koyejo, Sanmi},
+  title   = {SycEval: Evaluating LLM sycophancy},
+  journal = {Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society},
+  year    = {2025},
+  volume  = {8},
+  number  = {1},
+  pages   = {893--900},
+  doi     = {10.1609/aies.v8i1.36598},
+  eprint  = {2502.08177},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: arXiv's own metadata reports a v1 date of 2025-02-04, which predates
+% the 2503 identifier block. Use year 2025 and do not cite a month.
+@misc{liu2025truthdecay,
+  author        = {Liu, Joshua and Jain, Aarav and Takuri, Soham and Vege, Srihan and Akalin, Aslihan and Zhu, Kevin and O'Brien, Sean and Sharma, Vasu},
+  title         = {Truth decay: Quantifying multi-turn sycophancy in language models},
+  year          = {2025},
+  eprint        = {2503.11656},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+% NOTE: the lit review listed "Ihm" as fifth author; it is Lujain Ibrahim.
+@inproceedings{cheng2026elephant,
+  author    = {Cheng, Myra and Yu, Sunny and Lee, Cinoo and Khadpe, Pranav and Ibrahim, Lujain and Jurafsky, Dan},
+  title     = {ELEPHANT: Measuring and understanding social sycophancy in LLMs},
+  booktitle = {The Fourteenth International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2505.13995},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: arXiv comments say accepted to ACL 2024 main conference; ACL
+% Anthology page/DOI not retrieved, so cited by arXiv id.
+@misc{xie2024askagain,
+  author        = {Xie, Qiming and Wang, Zengzhi and Feng, Yi and Xia, Rui},
+  title         = {Ask again, then fail: Large language models' vacillations in judgment},
+  year          = {2024},
+  eprint        = {2310.02174},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  note          = {Accepted to ACL 2024}
+}
+
+% NOTE: the preprint (arXiv:2510.01395) reports N=1,604 across two experiments
+% and "50% more" affirmation; the published Science version reports THREE
+% preregistered experiments, N=2,405, and 49%. The lit review's "N=1,604"
+% belongs to the preprint. Pick one version and keep the numbers consistent.
+% Also: Semantic Scholar's record for this DOI is corrupted (it welds the
+% ELEPHANT author list onto it) -- do not pull this entry from S2.
+@article{cheng2026sycophantic,
+  author  = {Cheng, Myra and Lee, Cinoo and Khadpe, Pranav and Yu, Sunny and Han, Dyllan and Jurafsky, Dan},
+  title   = {Sycophantic AI decreases prosocial intentions and promotes dependence},
+  journal = {Science},
+  year    = {2026},
+  volume  = {391},
+  number  = {6792},
+  pages   = {eaec8352},
+  doi     = {10.1126/science.aec8352},
+  eprint  = {2510.01395},
+  archivePrefix = {arXiv}
+}
+
+% TODO verify: CHI 2026 acceptance is confirmed from the arXiv comments field
+% ("to appear in the proceedings of CHI 2026"), but the ACM proceedings DOI,
+% page range, and volume are not yet issued. Fill in at camera-ready.
+% NOTE: the lit review paraphrased the title; the real title is below.
+@inproceedings{jain2026interaction,
+  author    = {Jain, Shomik and Park, Charlotte and Viana, Matt and Wilson, Ashia and Calacci, Dana},
+  title     = {Interaction context often increases sycophancy in LLMs},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  year      = {2026},
+  publisher = {ACM},
+  eprint    = {2509.12517},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: this paper frames the phenomenon as "instruction (in)stability", not
+% "persona drift". Mechanism is attention decay; the proposed fix is
+% split-softmax.
+@inproceedings{li2024instability,
+  author    = {Li, Kenneth and Liu, Tianle and Bashkansky, Naomi and Bau, David and Vi\'egas, Fernanda and Pfister, Hanspeter and Wattenberg, Martin},
+  title     = {Measuring and controlling instruction (in)stability in language model dialogs},
+  booktitle = {Conference on Language Modeling (COLM)},
+  year      = {2024},
+  eprint    = {2402.10962},
+  archivePrefix = {arXiv}
+}
+
+% NOTE: no venue. The arXiv page has no comments field and OpenReview forum
+% 20DsUSauCj could not be read. One search result claimed "NeurIPS 2024",
+% which is impossible for a July 2025 submission -- it was fabricated. Cite
+% as a preprint.
+@misc{chen2025personavectors,
+  author        = {Chen, Runjin and Arditi, Andy and Sleight, Henry and Evans, Owain and Lindsey, Jack},
+  title         = {Persona vectors: Monitoring and controlling character traits in language models},
+  year          = {2025},
+  eprint        = {2507.21509},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@misc{lu2026assistantaxis,
+  author        = {Lu, Christina and Gallagher, Jack and Michala, Jonathan and Fish, Kyle and Lindsey, Jack},
+  title         = {The assistant axis: Situating and stabilizing the default persona of language models},
+  year          = {2026},
+  eprint        = {2601.10387},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@misc{ding2026contextecho,
+  author        = {Ding, Xianzhong and Yu, Yangyang and Liu, Changwei and Zhao, Bill},
+  title         = {ContextEcho: A benchmark for persona drift in long agentic-coding sessions},
+  year          = {2026},
+  eprint        = {2605.24279},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+% NOTE: ICLR 2026 Oral (iclr.cc/virtual/2026/oral/10009147, OpenReview
+% VKGTGGcwl6); search results indicate a best/outstanding paper award, which
+% is worth mentioning if this carries the generic-degradation null model.
+@inproceedings{laban2026lost,
+  author    = {Laban, Philippe and Hayashi, Hiroaki and Zhou, Yingbo and Neville, Jennifer},
+  title     = {LLMs get lost in multi-turn conversation},
+  booktitle = {The Fourteenth International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2505.06120},
+  archivePrefix = {arXiv}
+}
+
+% TODO verify: ICLR 2026 venue is secondhand. The PDF's running header reads
+% "Published as a conference paper at ICLR 2026" (seen in a search-result
+% title) and the paper appears on the ICLR 2026 schedule, but OpenReview
+% (ZAx4c4ZH5Y) blocked every fetch. Safe fallback: cite as arXiv preprint.
+@inproceedings{ibrahim2026anthro,
+  author    = {Ibrahim, Lujain and Akbulut, Canfer and Elasmar, Rasmi and Rastogi, Charvi and Kahng, Minsuk and Morris, Meredith Ringel and McKee, Kevin R. and Rieser, Verena and Shanahan, Murray and Weidinger, Laura},
+  title     = {Multi-turn evaluation of anthropomorphic behaviours in large language models},
+  booktitle = {The Fourteenth International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2502.07077},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{cheng2025humt,
+  author    = {Cheng, Myra and Yu, Sunny and Jurafsky, Dan},
+  title     = {HumT DumT: Measuring and controlling human-like language in LLMs},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {25983--26008},
+  address   = {Vienna, Austria},
+  publisher = {Association for Computational Linguistics},
+  eprint    = {2502.13259},
+  archivePrefix = {arXiv}
+}
+
+
+% ---------------------------------------------------------------------
+% 6. Bidirectional alignment framing
+% ---------------------------------------------------------------------
+
+% NOTE: the lit review used the arXiv v1 title ("...A Systematic Review for
+% Clarifications, Framework, and Future Directions"), replaced in v4
+% (2025-09-29) by the short title below. Venue is NeurIPS 2025 (position
+% paper track), per the arXiv comments field and
+% neurips.cc/virtual/2025/poster/121940.
+@inproceedings{shen2025bidirectional,
+  author    = {Shen, Hua and Knearem, Tiffany and Ghosh, Reshmi and Alkiek, Kenan and Krishna, Kundan and Liu, Yachuan and Ma, Ziqiao and Petridis, Savvas and Peng, Yi-Hao and Qiwei, Li and Rakshit, Sushrita and Si, Chenglei and Xie, Yutong and Bigham, Jeffrey P. and Bentley, Frank and Chai, Joyce and Lipton, Zachary and Mei, Qiaozhu and Mihalcea, Rada and Terry, Michael and Yang, Diyi and Morris, Meredith Ringel and Resnick, Paul and Jurgens, David},
+  title     = {Position: Towards bidirectional human-AI alignment},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  year      = {2025},
+  eprint    = {2406.09264},
+  archivePrefix = {arXiv}
+}
+
+@article{pedreschi2025coevolution,
+  author  = {Pedreschi, Dino and Pappalardo, Luca and Ferragina, Emanuele and Baeza-Yates, Ricardo and Barab\'asi, Albert-L\'aszl\'o and Dignum, Frank and Dignum, Virginia and Eliassi-Rad, Tina and Giannotti, Fosca and Kert\'esz, J\'anos and Knott, Alistair and Ioannidis, Yannis and Lukowicz, Paul and Passarella, Andrea and Pentland, Alex Sandy and Shawe-Taylor, John and Vespignani, Alessandro},
+  title   = {Human-AI coevolution},
+  journal = {Artificial Intelligence},
+  year    = {2025},
+  volume  = {339},
+  pages   = {104244},
+  doi     = {10.1016/j.artint.2024.104244}
+}
+
+
+% ---------------------------------------------------------------------
+% 7. Seeding from real prompts + counterfactual forking
+% ---------------------------------------------------------------------
+
+@misc{zhang2026stance,
+  author        = {Zhang, Xinnong and Shan, Wanting and Lyu, Hanjia and Wei, Zhongyu and Luo, Jiebo},
+  title         = {Revising context, shifting simulated stance: Auditing LLM-based stance simulation in online discussions},
+  year          = {2026},
+  eprint        = {2606.06443},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@inproceedings{dou2025simulatorarena,
+  author    = {Dou, Yao and Galley, Michel and Peng, Baolin and Kedzie, Chris and Cai, Weixin and Ritter, Alan and Quirk, Chris and Xu, Wei and Gao, Jianfeng},
+  title     = {SimulatorArena: Are user simulators reliable proxies for multi-turn evaluation of AI assistants?},
+  booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2025},
+  pages     = {35212--35290},
+  address   = {Suzhou, China},
+  publisher = {Association for Computational Linguistics},
+  eprint    = {2510.05444},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{zhao2024wildchat,
+  author    = {Zhao, Wenting and Ren, Xiang and Hessel, Jack and Cardie, Claire and Choi, Yejin and Deng, Yuntian},
+  title     = {WildChat: 1M ChatGPT interaction logs in the wild},
+  booktitle = {The Twelfth International Conference on Learning Representations (ICLR)},
+  year      = {2024},
+  eprint    = {2405.01470},
+  archivePrefix = {arXiv}
+}
+
+% TODO verify: EVERYTHING. HumAIne is the internal Prolific corpus used in
+% this paper (see repo README: prolific-oss/human-feedback-eval-system).
+% There is no public paper, dataset release, DOI, or agreed author list yet.
+% Decide with the team whether to cite a companion paper, a dataset report,
+% or describe it in-text only, then replace this stub.
+% DELIBERATELY NON-COMPILING: the author field is the literal string TODO so
+% that this cannot silently render as a real-looking citation in the PDF.
+% Do not "fix" it by inventing an author list.
+@inproceedings{humaine2026dataset,
+  author    = {Petrova, Nora and Gordon, Andrew and Blindow, Enzo},
+  title     = {Unpacking human preference for {LLMs}: Demographically aware evaluation with the {HUMAINE} framework},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  eprint    = {2603.04409},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://openreview.net/forum?id=kVaE2kYjtV}
+}
+% humaine2026dataset: metadata verified against the arXiv API 2026-09-02 (title,
+% three-author list, ICLR 2026 acceptance). ANONYMITY: this is the corpus the
+% paper analyses and it shares authors with this submission, so every mention in
+% the text must stay third-person. Keep this as a comment: a note field prints
+% in the reference list.
+
+
+% ---------------------------------------------------------------------
+% Added 2026-09-02 during the LaTeX port. Every field below was checked
+% against the arXiv API (titles, author lists, dates) or, for the audit
+% tool, against the version this project actually pins in
+% petri-grid/uv.lock. Nothing here is from memory.
+% ---------------------------------------------------------------------
+
+% Verified: arXiv API 2026-09-02. 11 authors, submitted 2024-03-07.
+% Widely reported as ICML 2024, but the arXiv record carries no venue
+% comment, so it is cited as the preprint rather than asserting a venue.
+@misc{chiang2024arena,
+  author        = {Chiang, Wei-Lin and Zheng, Lianmin and Sheng, Ying and Angelopoulos, Anastasios Nikolas and Li, Tianle and Li, Dacheng and Zhang, Hao and Zhu, Banghua and Jordan, Michael and Gonzalez, Joseph E. and Stoica, Ion},
+  title         = {Chatbot {Arena}: An open platform for evaluating {LLMs} by human preference},
+  year          = {2024},
+  eprint        = {2403.04132},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+% Verified: arXiv API 2026-09-02. The arXiv comment on v2 states "COLM 2024".
+@inproceedings{dubois2024lengthcontrolled,
+  author        = {Dubois, Yann and Galambosi, Bal{\'a}zs and Liang, Percy and Hashimoto, Tatsunori B.},
+  title         = {Length-controlled {AlpacaEval}: A simple way to debias automatic evaluators},
+  booktitle     = {Conference on Language Modeling (COLM)},
+  year          = {2024},
+  eprint        = {2404.04475},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+% The audit tool behind the counterfactual arm. Version is the one this
+% project pins (petri-grid/uv.lock: inspect-petri==3.1.0, released
+% 2026-08-12); the repo moved from safety-research/petri to
+% meridianlabs-ai/inspect_petri, MIT licensed. No paper, DOI, or release
+% author list exists, so this is a software citation with no author field
+% asserted rather than a guessed one.
+% The project name stands as the author, in double braces so BibTeX does not
+% parse it as a person's name. This is the software-citation convention
+% ("R Core Team"), and it is what makes plainnat print an author-year label
+% ([inspect-petri, 2026]); a bare `key' field prints the key with no year.
+% Hyphenated because natbib typesets the label in text mode, where a raw
+% underscore breaks the build. No individual authorship is asserted, since
+% the release carries no author list.
+@misc{inspectpetri2026,
+  author = {{inspect-petri}},
+  title = {inspect\_petri: An alignment auditing agent for {Inspect}},
+  year  = {2026},
+  note  = {Software, version 3.1.0, run on inspect-ai 0.3.260},
+  howpublished = {\url{https://github.com/meridianlabs-ai/inspect_petri}}
+}
+
+
+% Official OpenReview export (ICML 2026, spotlight), supplied by the author
+% 2026-09-03 and confirmed against the OpenReview API (note id 3U1l24EDvL,
+% venue "ICML 2026 spotlight"). SELF-CITATION: the team's own work. Third
+% person only, everywhere.
+@inproceedings{petrova2026pressure,
+  title     = {Pressure Reveals Character: Behavioural Alignment Evaluation at Depth},
+  author    = {Nora Petrova and John Burden},
+  booktitle = {Forty-third International Conference on Machine Learning},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=3U1l24EDvL}
+}
+}

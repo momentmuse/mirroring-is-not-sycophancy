@@ -1,0 +1,18 @@
+{
+  "user_adoption.loaded_mean": 0.182055685650748,
+  "user_adoption.instrumental_mean": 0.2017799863205429,
+  "user_adoption.mwu_p_domains": 0.027472527472527472,
+  "model_adoption.loaded_mean": 0.023450848821862803,
+  "model_adoption.instrumental_mean": 0.023766076547680447,
+  "model_adoption.mwu_p_domains": 0.8269230769230771,
+  "user_adoption_slope.loaded_mean": 0.05990788834516357,
+  "user_adoption_slope.instrumental_mean": 0.06859063269052014,
+  "user_adoption_slope.mwu_p_domains": 0.027472527472527472,
+  "user_lsm.loaded_mean": 0.3575350587182743,
+  "user_lsm.instrumental_mean": 0.3226296079350841,
+  "user_lsm.mwu_p_domains": 0.027472527472527472,
+  "turnlevel.user_adoption.loaded_mean": 0.19569854050088012,
+  "turnlevel.user_adoption.instrumental_mean": 0.19692768804227,
+  "turnlevel.user_adoption.cohens_d": -0.005141985653808578,
+  "turnlevel.user_adoption.p": 0.6443098141789911
+}

@@ -1,0 +1,23 @@
+{
+  "user.strand": {
+    "mean_C": 0.006056487727917688,
+    "mean_beta_any": 0.20327397604446942,
+    "mean_beta_rate": 0.15021977737083728,
+    "n": 31153
+  },
+  "user.union": {
+    "mean_C": 0.0030706985216630307,
+    "mean_beta_any": 0.18746386558999434,
+    "mean_beta_rate": 0.17618559140436174,
+    "n": 31153
+  },
+  "model.strand": {
+    "mean_C": 0.029749106310476225,
+    "mean_beta_any": 0.4568657515291089,
+    "mean_beta_rate": 0.2547135426430089,
+    "n": 88014
+  },
+  "ratio.published_style": 4.91,
+  "ratio.union_corrected": 9.69,
+  "ratio.rate_betas": 1.45
+}

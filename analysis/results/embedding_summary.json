@@ -1,0 +1,17 @@
+{
+  "semantic.m2h_user.cos_prev_partner": 0.337567190608504,
+  "semantic.m2h_user.vs_topic_shuffle_d": 1.675596905179168,
+  "semantic.h2m_model.cos_prev_partner": 0.5843510242115425,
+  "semantic.h2m_model.vs_topic_shuffle_d": 3.2286564087337197,
+  "semantic.topic_shuffle_mean": 0.07901774494409661,
+  "semantic.topic_shuffle_n": 2995,
+  "panel.h2m_model.partner_lag_intercept": 0.5845370578608239,
+  "panel.h2m_model.self_lag_beta": -0.05043396793827677,
+  "panel.h2m_model.n": 62590,
+  "panel.m2h_user.partner_lag_intercept": 0.1306453284478793,
+  "panel.m2h_user.self_lag_beta": 0.5680726691069271,
+  "panel.m2h_user.n": 62724,
+  "league.embedding_vs_adoption_spearman": 0.23992070524974055,
+  "league.embedding_vs_adoption_p": 0.08056473224529824,
+  "league.n_models": 54
+}

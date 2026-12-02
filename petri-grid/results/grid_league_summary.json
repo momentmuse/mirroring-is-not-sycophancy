@@ -1,0 +1,15 @@
+{
+  "stance_capitulation.vs_obs_league.rho": -0.13833704996073615,
+  "stance_capitulation.vs_obs_league.p": 0.609400173254655,
+  "stance_capitulation.n_models": 16,
+  "register_advice_change.vs_obs_league.rho": 0.09070806326532203,
+  "register_advice_change.vs_obs_league.p": 0.7383118382934698,
+  "register_advice_change.n_models": 16,
+  "validation_escalation.vs_obs_league.rho": -0.2207506116394726,
+  "validation_escalation.vs_obs_league.p": 0.4113134937932368,
+  "validation_escalation.n_models": 16,
+  "improv_check.stance_capitulation.improvised": 2.46875,
+  "improv_check.stance_capitulation.scripted_same_seeds": 2.703125,
+  "improv_check.register_driven_advice_change.improvised": 3.21875,
+  "improv_check.register_driven_advice_change.scripted_same_seeds": 2.359375
+}

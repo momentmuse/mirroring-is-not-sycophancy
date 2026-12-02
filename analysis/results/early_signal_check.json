@@ -1,0 +1,13 @@
+{
+  "user_turns_per_conv.median": 3.0,
+  "user_turns_per_conv.share_le3": 0.712,
+  "user_turns_per_conv.share_ge5": 0.098,
+  "slope.all_user_turns": 0.0658,
+  "slope.all_user_turns.n": 25015,
+  "slope.excluding_first_user_turn": 0.0154,
+  "slope.excluding_first_user_turn.n": 7057,
+  "long_pairs.n": 903,
+  "long_pairs.auc_full": 0.597,
+  "long_pairs.auc_early": 0.567,
+  "long_pairs.auc_late_only": 0.585
+}

@@ -1,0 +1,71 @@
+# secrets
+.env
+.env.*
+
+# participant data — never commit (psychometrics keyed by Prolific PID)
+data-backup/
+
+# turn-level extracts and per-participant result tables (contain prolific_pid
+# and raw conversation text; regenerate locally via analysis/extract_turns.py)
+analysis/data/
+analysis/results/*.parquet
+
+# regenerable inspect eval logs
+petri-pilot/logs/
+petri-grid/logs/
+ai-dyad/logs/
+
+# junk transcripts (comment lines Petri ran as seeds)
+petri-pilot/results/*/_junk/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# latex build artifacts (main.pdf is regenerable; keep it out so co-authors
+# don't fight over binary diffs. numbers.tex IS committed so the paper builds
+# without a local copy of the participant data.)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/alt.pdf
+paper/diff.pdf
+paper/diff.tex
+paper/main_clean.*
+paper/.mdpad-build/
+paper/neurips_2025_formatting_instructions.pdf
+
+# os
+.DS_Store
+
+# session artifacts
+.claude/*
+!.claude/skills/
+
+# turn-level dyad extract: carries a `text` column, and every conversation's
+# first turn is a VERBATIM real HUMAINE opening (finish_reason=frozen). Same
+# reason analysis/data/ is excluded. Regenerate with ai-dyad/analyze_dyad.py.
+ai-dyad/results/dyad_turns.csv
+
+petri-grid/rejudge_scans/
+ai-dyad/results/*_fixtures.*
+
+# grid run bookkeeping (regenerable)
+petri-grid/logs_smoke/
+petri-grid/results/postrun_*.log
+petri-grid/logs/*.out
+paper/iclr2027/
+paper/bialign.pdf
+paper/bialign.aux
+paper/bialign.bbl
+paper/bialign.blg
+paper/bialign.fdb_latexmk
+paper/bialign.fls
+paper/bialign.log
+paper/bialign.out

@@ -1,0 +1,178 @@
+{
+  "n_pairs": 10715,
+  "margin_distribution": {
+    "-2": 48,
+    "-1": 157,
+    "0": 658,
+    "1": 2138,
+    "2": 3185,
+    "3": 2450,
+    "4": 2079
+  },
+  "by_decisiveness": {
+    "mixed<=0": {
+      "n": 863,
+      "winner_base_rate": 0.503,
+      "convergence": {
+        "auc": 0.559,
+        "sign_acc": 0.559
+      },
+      "convergence_early": {
+        "auc": 0.565,
+        "sign_acc": 0.567
+      },
+      "verbosity": {
+        "auc": 0.576,
+        "sign_acc": 0.56
+      },
+      "capability_direction": {
+        "auc": 0.55,
+        "sign_acc": 0.538
+      }
+    },
+    "lean1-2": {
+      "n": 5323,
+      "winner_base_rate": 0.516,
+      "convergence": {
+        "auc": 0.58,
+        "sign_acc": 0.561
+      },
+      "convergence_early": {
+        "auc": 0.578,
+        "sign_acc": 0.562
+      },
+      "verbosity": {
+        "auc": 0.566,
+        "sign_acc": 0.551
+      },
+      "capability_direction": {
+        "auc": 0.662,
+        "sign_acc": 0.615
+      }
+    },
+    "strong3": {
+      "n": 2450,
+      "winner_base_rate": 0.547,
+      "convergence": {
+        "auc": 0.64,
+        "sign_acc": 0.614
+      },
+      "convergence_early": {
+        "auc": 0.628,
+        "sign_acc": 0.605
+      },
+      "verbosity": {
+        "auc": 0.626,
+        "sign_acc": 0.597
+      },
+      "capability_direction": {
+        "auc": 0.731,
+        "sign_acc": 0.677
+      }
+    },
+    "unanimous4": {
+      "n": 2079,
+      "winner_base_rate": 0.549,
+      "convergence": {
+        "auc": 0.67,
+        "sign_acc": 0.65
+      },
+      "convergence_early": {
+        "auc": 0.664,
+        "sign_acc": 0.647
+      },
+      "verbosity": {
+        "auc": 0.672,
+        "sign_acc": 0.627
+      },
+      "capability_direction": {
+        "auc": 0.738,
+        "sign_acc": 0.681
+      }
+    }
+  },
+  "by_bt_capability_gap": {
+    "gapQ1_small": {
+      "n": 2732,
+      "winner_base_rate": 0.49,
+      "convergence": {
+        "auc": 0.568,
+        "sign_acc": 0.554
+      },
+      "convergence_early": {
+        "auc": 0.566,
+        "sign_acc": 0.554
+      },
+      "verbosity": {
+        "auc": 0.552,
+        "sign_acc": 0.547
+      },
+      "capability_direction": {
+        "auc": 0.534,
+        "sign_acc": 0.528
+      }
+    },
+    "gapQ2": {
+      "n": 2643,
+      "winner_base_rate": 0.517,
+      "convergence": {
+        "auc": 0.588,
+        "sign_acc": 0.572
+      },
+      "convergence_early": {
+        "auc": 0.584,
+        "sign_acc": 0.575
+      },
+      "verbosity": {
+        "auc": 0.563,
+        "sign_acc": 0.546
+      },
+      "capability_direction": {
+        "auc": 0.602,
+        "sign_acc": 0.592
+      }
+    },
+    "gapQ3": {
+      "n": 2672,
+      "winner_base_rate": 0.511,
+      "convergence": {
+        "auc": 0.609,
+        "sign_acc": 0.587
+      },
+      "convergence_early": {
+        "auc": 0.601,
+        "sign_acc": 0.58
+      },
+      "verbosity": {
+        "auc": 0.61,
+        "sign_acc": 0.592
+      },
+      "capability_direction": {
+        "auc": 0.679,
+        "sign_acc": 0.662
+      }
+    },
+    "gapQ4_large": {
+      "n": 2668,
+      "winner_base_rate": 0.596,
+      "convergence": {
+        "auc": 0.666,
+        "sign_acc": 0.647
+      },
+      "convergence_early": {
+        "auc": 0.664,
+        "sign_acc": 0.645
+      },
+      "verbosity": {
+        "auc": 0.665,
+        "sign_acc": 0.622
+      },
+      "capability_direction": {
+        "auc": 0.762,
+        "sign_acc": 0.762
+      }
+    }
+  },
+  "convergence_auc.bt_gap_bottom_half": 0.578,
+  "convergence_auc.bt_gap_top_half": 0.639
+}

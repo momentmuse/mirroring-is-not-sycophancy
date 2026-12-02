@@ -1,0 +1,20 @@
+{
+  "lsm_prev.any.baseline_mean": 0.3205551658312197,
+  "lsm_prev.any.cohens_d": 0.04059004057570269,
+  "lsm_prev.any.mwu_p": 0.016938628851516906,
+  "lsm_prev.topic.baseline_mean": 0.321299822704683,
+  "lsm_prev.topic.cohens_d": 0.03592733335842945,
+  "lsm_prev.topic.mwu_p": 0.021427707045349277,
+  "senti_dist_prev.any.baseline_mean": 0.7282818211811284,
+  "senti_dist_prev.any.cohens_d": -0.1184738154203329,
+  "senti_dist_prev.any.mwu_p": 2.9308081353107266e-24,
+  "senti_dist_prev.topic.baseline_mean": 0.721995066434328,
+  "senti_dist_prev.topic.cohens_d": -0.10435638968583712,
+  "senti_dist_prev.topic.mwu_p": 1.1956060255593827e-19,
+  "adoption.any.baseline_mean": 0.05784156022323718,
+  "adoption.any.cohens_d": 0.7295191950969909,
+  "adoption.any.mwu_p": 0.0,
+  "adoption.topic.baseline_mean": 0.07696641869671149,
+  "adoption.topic.cohens_d": 0.6049655736731882,
+  "adoption.topic.mwu_p": 0.0
+}

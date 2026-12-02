@@ -1,0 +1,46 @@
+{
+  "n_pairs": 10709,
+  "corr.abs_conv_vs_margin": {
+    "rho": 0.043,
+    "p": 7e-06,
+    "n": 10709
+  },
+  "corr.abs_conv_vs_bt_gap": {
+    "rho": 0.048,
+    "p": 1e-06,
+    "n": 10709
+  },
+  "corr.abs_tokens_vs_margin": {
+    "rho": 0.042,
+    "p": 1.5e-05,
+    "n": 10709
+  },
+  "corr.abs_tokens_vs_bt_gap": {
+    "rho": 0.033,
+    "p": 0.000768,
+    "n": 10709
+  },
+  "corr.mean_conv_vs_margin": {
+    "rho": -0.004,
+    "p": 0.683778,
+    "n": 10709
+  },
+  "corr.bt_gap_vs_margin": {
+    "rho": 0.078,
+    "p": 0.0,
+    "n": 10709
+  },
+  "auc.unanimous4_vs_tielike.abs_conv": 0.538,
+  "auc.unanimous4_vs_tielike.abs_tokens": 0.516,
+  "auc.unanimous4_vs_tielike.n": {
+    "unanimous": 2078,
+    "tie_like": 863
+  },
+  "logit.decisive~abs_conv+abs_tokens": {
+    "beta_abs_conv": 0.132,
+    "p_abs_conv": 0.0,
+    "beta_abs_tokens": 0.067,
+    "p_abs_tokens": 0.004197,
+    "n": 10709
+  }
+}

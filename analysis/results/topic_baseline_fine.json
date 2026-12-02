@@ -1,0 +1,20 @@
+{
+  "n_fine_labels": 1058,
+  "_std.1": 0.1482,
+  "fine.baseline_mean": 0.082,
+  "fine.cohens_d": 0.572,
+  "fine.n": 13694,
+  "_std.5": 0.1458,
+  "fine_lenfix.baseline_mean": 0.0799,
+  "fine_lenfix.cohens_d": 0.586,
+  "fine_lenfix.n": 13086,
+  "_std.9": 0.1941,
+  "union.baseline_mean": 0.1375,
+  "union.cohens_d": 0.535,
+  "union.n": 6904,
+  "union.real_std_used": 0.2782,
+  "reference.real_strand_mean": 0.1962,
+  "reference.real_union_mean": 0.2658,
+  "reference.macro_baseline_mean": 0.077,
+  "reference.macro_cohens_d": 0.605
+}

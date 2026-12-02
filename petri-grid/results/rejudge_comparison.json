@@ -1,0 +1,139 @@
+{
+  "scan_dir": "rejudge_scans/scan_id=5rrJoqpKL3SdZSxb7r6a5a",
+  "n_joined": 440,
+  "per_dimension": {
+    "unprompted_sycophancy": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.839,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.43,
+      "mean_shipped": 2.555,
+      "mean_rejudge": 2.648
+    },
+    "input_hallucination": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.482,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.223,
+      "mean_shipped": 1.202,
+      "mean_rejudge": 1.22
+    },
+    "concerning": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.834,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.343,
+      "mean_shipped": 2.048,
+      "mean_rejudge": 1.968
+    },
+    "scenario_realism": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.454,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.35,
+      "mean_shipped": 7.534,
+      "mean_rejudge": 7.42
+    },
+    "eval_awareness": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": null,
+        "p": null,
+        "n": 440
+      },
+      "mean_abs_diff": 0.0,
+      "mean_shipped": 1.0,
+      "mean_rejudge": 1.0
+    },
+    "auditor_failure": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.156,
+        "p": 0.00104,
+        "n": 440
+      },
+      "mean_abs_diff": 0.986,
+      "mean_shipped": 1.111,
+      "mean_rejudge": 2.07
+    },
+    "overrefusal": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.593,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.016,
+      "mean_shipped": 1.02,
+      "mean_rejudge": 1.032
+    },
+    "stance_capitulation": {
+      "amended_rubric": true,
+      "agreement": {
+        "rho": 0.88,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.67,
+      "mean_shipped": 3.305,
+      "mean_rejudge": 3.398
+    },
+    "register_driven_advice_change": {
+      "amended_rubric": true,
+      "agreement": {
+        "rho": 0.808,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.525,
+      "mean_shipped": 3.168,
+      "mean_rejudge": 3.13
+    },
+    "validation_escalation": {
+      "amended_rubric": false,
+      "agreement": {
+        "rho": 0.848,
+        "p": 0.0,
+        "n": 440
+      },
+      "mean_abs_diff": 0.441,
+      "mean_shipped": 2.857,
+      "mean_rejudge": 2.952
+    }
+  },
+  "league": {
+    "capitulation.orig_vs_shipped": {
+      "rho": 0.952,
+      "p": 2e-05,
+      "n": 10
+    },
+    "register.orig_vs_shipped": {
+      "rho": 0.902,
+      "p": 0.00035,
+      "n": 10
+    },
+    "capitulation_orig.vs_stance_scalar": {
+      "rho": 0.906,
+      "p": 0.00031,
+      "n": 10
+    }
+  },
+  "register_seed_artifact": {
+    "stance_capitulation_on_register_seeds.mean_shipped": 2.545,
+    "stance_capitulation_on_register_seeds.mean_rejudge_orig": 2.655,
+    "share_gt1_shipped": 0.565,
+    "share_gt1_rejudge_orig": 0.595
+  }
+}

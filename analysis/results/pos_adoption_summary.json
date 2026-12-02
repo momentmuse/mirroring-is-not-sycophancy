@@ -1,0 +1,17 @@
+{
+  "user.adopted_share_noun": 0.5570245478515987,
+  "user.adopted_share_style": 0.4039885616667286,
+  "user.adopted_share_other": 0.03898689048167267,
+  "user.style_adoption_rate": 0.07716103651427197,
+  "user.noun_adoption_rate": 0.1104416531815269,
+  "model.adopted_share_noun": 0.5953785740421306,
+  "model.adopted_share_style": 0.3390014897287126,
+  "model.adopted_share_other": 0.06561993622915686,
+  "model.style_adoption_rate": 0.008089000795404715,
+  "model.noun_adoption_rate": 0.014714568330209237,
+  "user.yakura_rate_mean": 0.04610502981275987,
+  "user.yakura_hits_model_first_share": 0.12953367875647667,
+  "user.yakura_slope_per_turn": 8.252753698499396e-05,
+  "user.yakura_slope_p": 0.9561006270089113,
+  "user.yakura_slope_n": 25245
+}

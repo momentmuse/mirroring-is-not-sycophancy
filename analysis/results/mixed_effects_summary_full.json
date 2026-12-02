@@ -1,0 +1,98 @@
+{
+  "label": "full",
+  "n_turn_rows": 874923,
+  "dq_excluded_rows": 52052,
+  "slope.m2h_user.dq_none": {
+    "mean": 0.06526337015294378,
+    "se": 0.00023601793248068535,
+    "p": 0.0,
+    "n": 123845,
+    "n_groups": 24699
+  },
+  "slope.h2m_model.dq_none": {
+    "mean": -0.0043478113223903705,
+    "se": 3.8113794415372555e-05,
+    "p": 0.0,
+    "n": 124942,
+    "n_groups": 24823
+  },
+  "slope.m2h_user.dq_avoid": {
+    "mean": 0.06538524209319733,
+    "se": 0.00024052420505067852,
+    "p": 0.0,
+    "n": 116705,
+    "n_groups": 24242
+  },
+  "slope.h2m_model.dq_avoid": {
+    "mean": -0.004367712571974368,
+    "se": 3.908960066465862e-05,
+    "p": 0.0,
+    "n": 117584,
+    "n_groups": 24366
+  },
+  "slope.m2h_user.dq_avoid+review": {
+    "mean": 0.06554287930836197,
+    "se": 0.00025241746211053273,
+    "p": 0.0,
+    "n": 102757,
+    "n_groups": 22388
+  },
+  "slope.h2m_model.dq_avoid+review": {
+    "mean": -0.004373754446956529,
+    "se": 4.09081132834816e-05,
+    "p": 0.0,
+    "n": 103385,
+    "n_groups": 22474
+  },
+  "vote.adoption_diff": {
+    "mean": 0.02236921731954707,
+    "se": 0.0005224653536463419,
+    "p": 0.0,
+    "n": 50806,
+    "n_groups": 22810
+  },
+  "vote.adoption_diff.verbosity_controlled": {
+    "intercept": 0.01618237324640201,
+    "p": 2.644902012376513e-242,
+    "verbosity_beta": 0.0001168931737794061
+  },
+  "league.anova_f_p": 0.0,
+  "league.model_identity_r2": 0.035397316029408876,
+  "league.spearman_vs_sample": {
+    "rho": 0.9848834544281817,
+    "p": 2.8516359853525655e-41,
+    "n_models": 54
+  },
+  "early_convergence.vote": {
+    "mean_diff": 0.020956432608690404,
+    "t": 41.28087775132716,
+    "p": 0.0,
+    "n": 50806
+  },
+  "stability.icc1": {
+    "icc": 0.14425468796375865,
+    "anova_p": 0.0,
+    "n_people": 5856,
+    "mean_convs": 10.165983606557377
+  },
+  "stability.icc1_session": {
+    "icc": 0.1072957424779178,
+    "anova_p": 2.7547246927555454e-96,
+    "n_people": 2420,
+    "mean_sessions": 7.537603305785124
+  },
+  "stability.icc1_strand_same_people": {
+    "icc": 0.11231689871814814,
+    "anova_p": 0.0,
+    "n_people": 2421,
+    "mean_units": 15.06815365551425
+  },
+  "stability.icc1_one_strand": {
+    "icc": 0.08373885502341831,
+    "icc_min": 0.07666642988397282,
+    "icc_max": 0.09016343475517395,
+    "n_draws": 20,
+    "n_people": 2421,
+    "mean_units": 7.536142090045438
+  }
+}

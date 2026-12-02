@@ -1,0 +1,11 @@
+{
+  "n_pairings": 4000,
+  "n_baseline_turns": 13218,
+  "mean_opening_cosine_to_neighbour": 0.626,
+  "nn.baseline_mean": 0.1252,
+  "nn.baseline_std": 0.1901,
+  "nn.cohens_d": 0.328,
+  "reference.real_mean": 0.1962,
+  "reference.macro_d": 0.605,
+  "reference.rawlabel_d": 0.572
+}

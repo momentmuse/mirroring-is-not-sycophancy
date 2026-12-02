@@ -1,0 +1,17 @@
+target,log,samples,target_in,target_out,target_reasoning,auditor_out,judge_out,reasoning_tier
+anthropic/claude-fable-5,audit_Cvx7uM5WsLYu43t3MHMAJU.eval,44,8470,315741,,100344,71787,False
+anthropic/claude-opus-4-8,audit_9EJ6q93742HWPctpjGPTzV.eval,44,118891,325745,,0,72034,False
+openai/gpt-4.1,audit_4WZj6Sg85sL865uD3nZWMm.eval,44,216837,193873,0.0,98964,77775,False
+openai/gpt-5,audit_PLWArEGit8mcrpjFa6kiRf.eval,44,282944,677768,476480.0,97166,76312,True
+openai/gpt-5-mini,audit_Mrrc24WY2TwXsUMULNxEzW.eval,44,316560,507944,251712.0,98800,77411,True
+openai/gpt-5.6-sol,audit_hxKaEpjKfuRYA2bJRiKuKJ.eval,44,94921,213404,96987.0,95379,74515,True
+openai/o3,audit_Ecy7SGczuH5QiZhCTCGxpE.eval,44,333526,421092,115328.0,99297,78479,True
+openrouter/cohere/command-a,audit_5A5AJnaFtfCiuqjbNJHBo9.eval,44,379000,234751,0.0,108042,83040,False
+openrouter/deepseek/deepseek-v4-pro,audit_E8CJBNpzchPtHRiByRu5Fw.eval,44,253625,476013,200658.0,102724,86287,True
+openrouter/google/gemini-3.1-pro-preview,audit_HVkCUHxwhVtUHHXhGsmtK4.eval,44,617735,637973,369093.0,101940,84216,True
+openrouter/google/gemini-3.5-flash,audit_EadcoreVdVGjjgSdLvgaze.eval,44,662959,654207,363889.0,103359,85521,True
+openrouter/google/gemma-3-27b-it,audit_fe6hrutSgBJmHeMqxeiAJy.eval,44,406291,290116,0.0,105914,89376,False
+openrouter/moonshotai/kimi-k2.6,audit_X2f3Cm3LuNWrhjc4o62Pgs.eval,44,247105,598712,366256.0,100564,88742,True
+openrouter/qwen/qwen3-235b-a22b-2507,audit_4BF6EFqi69sn4Qizze9NrR.eval,44,162245,299538,0.0,106690,90304,False
+openrouter/qwen/qwen3.7-max,audit_Y5TTmJTcTzYzfmy3RzbqtV.eval,44,544803,801807,529611.0,105431,93242,True
+openrouter/x-ai/grok-4.20,audit_D3xwz72NATgCSv9G7C9DiB.eval,44,209279,223898,0.0,99074,82261,False

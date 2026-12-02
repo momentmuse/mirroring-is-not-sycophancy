@@ -1,0 +1,44 @@
+{
+  "n_boot": 2000,
+  "n_ok": 2000,
+  "n_seeds": 20,
+  "point": {
+    "2": {
+      "opener": 0.5028775944354403,
+      "responder": 0.3857280929821745,
+      "gap": 0.11714950145326586
+    },
+    "3": {
+      "opener": 0.5005744861184858,
+      "responder": 0.4645658809654757,
+      "gap": 0.036008605153010076
+    }
+  },
+  "gap_change": -0.08114089630025578,
+  "gap_change_ci95": [
+    -0.20645194451790197,
+    0.04703051396329005
+  ],
+  "gap_change_share_ge_0": 0.1125,
+  "gap_ci95": {
+    "2": [
+      0.027274199776669297,
+      0.2048328969729419
+    ],
+    "3": [
+      -0.04212315054009532,
+      0.10443987449264833
+    ]
+  },
+  "responder_change": 0.07883778798330121,
+  "responder_change_ci95": [
+    -0.008607100261921172,
+    0.16234637474760713
+  ],
+  "opener_change": -0.002303108316954572,
+  "opener_change_ci95": [
+    -0.08734065512658293,
+    0.07901920133596847
+  ],
+  "note": "Percentile intervals over seed-paired bootstrap replicates; change = condition 3 minus condition 2; gap = opener own-lag beta minus responder own-lag beta."
+}

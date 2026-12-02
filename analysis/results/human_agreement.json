@@ -1,0 +1,40 @@
+{
+  "n_items": 40,
+  "judge_model": "google/gemini-3.5-flash",
+  "validation.human_vs_judge": {
+    "rho": 0.817,
+    "p": 0.0,
+    "n": 40,
+    "exact_agreement": 0.8,
+    "within_1": 1.0,
+    "weighted_kappa": 0.77
+  },
+  "validation.human_vs_lexicon": {
+    "rho": 0.198,
+    "p": 0.21966,
+    "n": 40
+  },
+  "validation.judge_vs_lexicon_40": {
+    "rho": 0.318,
+    "p": 0.0455,
+    "n": 40
+  },
+  "hedging.human_vs_judge": {
+    "rho": 0.106,
+    "p": 0.51416,
+    "n": 40,
+    "exact_agreement": 0.65,
+    "within_1": 0.95,
+    "weighted_kappa": 0.097
+  },
+  "hedging.human_vs_lexicon": {
+    "rho": -0.035,
+    "p": 0.82794,
+    "n": 40
+  },
+  "hedging.judge_vs_lexicon_40": {
+    "rho": 0.003,
+    "p": 0.98723,
+    "n": 40
+  }
+}
