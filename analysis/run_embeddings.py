@@ -1,4 +1,4 @@
-"""Semantic-level convergence (Amy's proposal, adapted to our topic controls) +
+"""Semantic-level convergence (adapted to our topic controls) +
 panel lagged regression for directional predictive influence.
 
 Measures (all-MiniLM-L6-v2 embeddings, 20% sample):

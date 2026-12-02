@@ -1,5 +1,5 @@
 """Does convergence predict votes better when the two models are clearly
-separated (Nora: prior feature-based predictor went 66% -> 82% on pairs with a
+separated (a prior feature-based predictor went 66% -> 82% on pairs with a
 capability gap)?
 
 Two independent stratifications of the within-pair vote prediction task:

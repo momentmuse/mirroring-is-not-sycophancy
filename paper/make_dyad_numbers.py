@@ -3,7 +3,9 @@
 Reads ai-dyad/results/dyad_summary.json (the only source of AI-arm
 statistics) and the corpus-side self-lag macros already in numbers.tex, so
 the cross-arm comparison uses exactly the numbers the paper prints elsewhere.
-Nothing here is typed by hand. Run:  python3 make_dyad_numbers.py
+Everything is computed from those files except three constants near the
+end (total cost and the 40/20 replay-source split), each marked with its
+source. Run:  python3 make_dyad_numbers.py
 """
 import json, re, pathlib
 H = pathlib.Path(__file__).resolve().parent
@@ -91,6 +93,7 @@ emit("DyTruncPct", 100*S["truncation"]["overall_rate"], "{:.2f}")
 emit("DyFlags", S["n_compliance_flags"], "{:d}")
 emit("DyTurns", S["n_turns"], "{:d}")
 emit("DyCostTotal", 185.35, "{:.0f}")          # source: runner spend, credits + BYOK
+# source: ai-dyad/results/dyad_turns.csv (not released; carries turn text)
 emit("DyReplayCross", 40, "{:d}"); emit("DyReplaySame", 20, "{:d}")
 emit("DyExchanges", S["by_rung"]["2"]["n_streams"] and 10, "{:d}")
 

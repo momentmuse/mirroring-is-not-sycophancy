@@ -1,4 +1,4 @@
-"""Render MATERIALS.md (Nora's review document) from the frozen materials files."""
+"""Render MATERIALS.md (the human-readable review document) from the frozen materials files."""
 
 import json
 from pathlib import Path

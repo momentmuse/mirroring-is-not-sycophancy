@@ -1,6 +1,6 @@
 """Two-tier validation, tier 2: LLM judge (Gemini, different family from auditor/judge/
 targets' Anthropic+OpenAI stack) rates 220 model turns on validation and hedging with
-the same 3-point rubric Nora uses. Her 40 items are a strict subset, so human-judge
+the same 3-point rubric as the human rater. The human rater's 40 items are a strict subset, so human-judge
 agreement is computable on the overlap, and judge-lexicon agreement at scale.
 
 Output: data/llm_judge_ratings.csv (gitignored: contains turn text hashes + ratings;
