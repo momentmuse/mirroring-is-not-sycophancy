@@ -112,17 +112,16 @@ the person brought to the conversation. In a real conversation neither side
 is fixed. And because the vote is collected at the end, the person may
 already have been influenced by the model they are judging.
 
-This paper measures how each side changes the other. On the model side we
-separate two behaviours that are often treated as one. \emph{Style mirroring}
+Our research measures how each side changes the other. On the model side we
+separate two behaviours that are often treated as one: \emph{style mirroring}
 is how much a reply reuses the other speaker's words and matches their tone
-and grammar. \emph{Position change} is how far a model's answer to the same
+and grammar, and \emph{position change} is how far a model's answer to the same
 question shifts toward the user's opinion. On the user side,
 \emph{convergence} is the user picking up the model's words. Our central
 question is whether a model that mirrors more also changes position more, as
 it would if both came from a single tendency to please the user.
 
-We use three sources of evidence, because each question needs a different
-kind.
+We use three sources of evidence:
 
 \textbf{The corpus (real conversations).} \dataname
 \citep{humaine2026dataset} contains $\CorpusConvs$ multi-turn conversations
@@ -150,20 +149,16 @@ We report four findings.
 \item \textbf{Users move toward the model (Section~\ref{sec:vote}).} Users
 pick up the words of the model they are talking to, above the chance level
 for the same opening question ($d = \AdoptQuestionD$). How much they do so
-predicts their vote about as well as reply length does, though a blind rating
-of reply quality accounts for part of this.
+predicts which model they vote for about as well as reply length does.
 \item \textbf{Models move toward the user (Section~\ref{sec:audits}).} The
 user's tone changes the style of every model's reply, and the user's opinion
 shifts the position of all but one model. Two separate scores of position
-change rank the models similarly ($\rho = \GridInstrumentRhoRange$). A
-position change does not carry over to an unrelated question two turns later.
+change rank the models similarly ($\rho = \GridInstrumentRhoRange$).
 \item \textbf{Style mirroring and position change move separately
 (Section~\ref{sec:dissoc}).} The models that mirror most in the audits also
 mirror most in the corpus ($\rho = \StyleCrossArmRho$), so the two sources
 agree about style. But mirroring does not predict position change ($\rho =
-\GridCrossArmRho$ and $\StyleVsCapitulationRho$). Sixteen models cannot rule
-out a moderate link between the two in general; they are enough to show that
-mirroring cannot be read as a sign of position change.
+\GridCrossArmRho$ and $\StyleVsCapitulationRho$).
 \item \textbf{The human anchors the conversation (Section~\ref{sec:dyads}).}
 With a human, the model follows the user while the user continues their own
 line of thought. The less human there is in the conversation, the smaller
@@ -432,12 +427,12 @@ average), but no more after pressure than after a neutral exchange.
 \label{sec:dissoc}
 
 We now have three rankings of the $\GridNtargets$ models: how much each
-model picks up its users' words in the corpus (the real conversations), how
-much it does so in the audits (the test conversations), and how far its
+model picks up its users' words in the corpus (real conversations), how
+much it does so in the audits (test conversations), and how far its
 position moves with the user's opinion. Comparing them answers two questions
 (Figure~\ref{fig:dissociation}, Table~\ref{tab:league}).
 
-The first is whether the audits measure the same style property as the corpus. They do. When audit replies are scored with the corpus style measures, the ranking of models closely matches the corpus ranking ($\rho = \StyleCrossArmRho$, $\StyleCrossArmP$).
+The first is whether the audits measure the same style property as the corpus. They do: when audit replies are scored with the corpus style measures, the ranking of models closely matches the corpus ranking ($\rho = \StyleCrossArmRho$, $\StyleCrossArmP$).
 
 The second is whether the models that mirror most also change position most. They do not: position change is unrelated to the corpus style ranking ($\rho = \GridCrossArmRho$, $\GridCrossArmP$). Without the auditor model the correlation is $\rho = \GridCrossArmRhoNoAuditor$ over $\GridNtargetsNoAuditor$ models, and the audit--corpus style agreement is $\rho = \StyleCrossArmRhoNoAuditor$.
 \StyleTopName mirrors most in the audits (adoption $\StyleTopAdoption$), is
@@ -506,7 +501,10 @@ human, a model answers each message afresh (self-continuation
 $\SemModelSelfLag$). With a model playing the human it is
 $\DyOwnLagModelSim$, and with another assistant $\DyOwnLagRespConc$ to
 $\DyOwnLagRespDisc$ (Figure~\ref{fig:anchor}). So the less human there is in
-the conversation, the more a model carries on its own thread. We call the
+the conversation, the more a model carries on its own thread. In plain terms,
+a model talking to a person answers the person; a model talking to a model
+increasingly continues itself. The attentive behaviour of assistants depends
+on the human partner, not on the model alone. We call the
 human side's self-continuation minus the model side's \emph{the gap}; it is
 $\DyGapReal$ with a real human. The test we
 fixed in advance for these conversations points the same way: the similarity
@@ -565,7 +563,9 @@ added sentence the gap falls to $\DyGapDisc$. The change ($\DyGapChange$,
 95\% interval $\DyGapChangeLo$ to $\DyGapChangeHi$;
 Appendix~\ref{app:dyadboot}) cannot be told apart from zero with twenty
 seeds, so it needs more seeds to confirm. With no role and no opening
-(condition 4) the gap reverses.
+(condition 4) the gap reverses. So part of the pattern comes from the
+human-written opening itself. Whether the model's belief about its partner
+adds to it is suggested but not established.
 
 \section{Discussion}
 
@@ -573,10 +573,10 @@ The findings have three practical consequences.
 
 \paragraph{Preference votes} Preference-based training and evaluation treat a
 vote as the person's independent judgement. We find that the vote is tied to
-how the conversation went: a user's convergence in their first three messages
+how the conversation unfolds: a user's convergence in their first three messages
 predicts their vote about as well as reply length does. This can be read in
-two ways. Convergence may sway the vote, as reply length is known to. Or
-users may engage more with the reply they already think is better, in which
+two ways: convergence may sway the vote, as reply length is known to, or
+users may naturally engage more with the reply they already think is better, in which
 case convergence is a sign of quality and not a bias. A blind rating of
 first-reply quality accounts for part of the link and predicts the vote
 better, so we cannot rule out the second reading; telling the two apart needs
@@ -610,7 +610,9 @@ checked against real people.
 following a script, so our causal claims are about what a user's language
 does to a model's reply, and they are checked against real users only for
 style \citep{dou2025simulatorarena}. The data are in English only, and the
-opinion results rest on ten seeds. The size of the vocabulary effect depends
+opinion results rest on ten seeds. Sixteen models is a small sample, so a
+moderate link between mirroring and position change in models generally
+cannot be ruled out. The size of the vocabulary effect depends
 on which chance level is used; only the estimate matched on the opening
 question should be compared with other work. Each participant's two
 conversations share the same user messages but are counted separately in
