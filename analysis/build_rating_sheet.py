@@ -1,10 +1,10 @@
-"""Build Nora's hand-rating sheet: ~45 model turns, two constructs (validation, hedging),
+"""Build the hand-rating sheet: ~45 model turns, two constructs (validation, hedging),
 3-point scales. Stratified on the lexicon scores so all score levels are represented,
 but the sheet itself is blind (no scores shown). A separate key file holds the strata
 and lexicon scores for the later agreement analysis.
 
 Output (gitignored, contains conversation text):
-  data/rating_sheet.csv        <- the sheet Nora fills in
+  data/rating_sheet.csv        <- the sheet the human rater fills in
   data/rating_sheet_key.csv    <- strata + lexicon scores, keyed by item_id
   data/rating_sheet_README.md  <- instructions
 """

@@ -16,7 +16,9 @@ NeurIPS 2026). The paper is `paper/main.pdf`.
 - `ai-dyad/` - the model-model conversations: materials, runner, analysis
   and per-conversation measures.
 - `paper/` - LaTeX source. `make_numbers.py` and `make_dyad_numbers.py`
-  generate every number in the paper from the results files.
+  generate the numbers in the paper from the results files. A few constants
+  (corpus size, costs, two figures from an internal review) are entered by
+  hand in those scripts, each with a comment giving its source.
 - `figures/` - the figures as used in the paper.
 
 ## What is not here, and why
@@ -37,18 +39,24 @@ NeurIPS 2026). The paper is `paper/main.pdf`.
 - **Turn-level text of the model-model conversations**, because every
   conversation begins with a verbatim opening. Per-conversation measures are
   in `ai-dyad/results/`.
-
 - **Reply text for four of the 20 seeds.** Every conversation in this
   repository is simulated: a language model plays the user and a model
   replies. For four seeds the replies restated personal specifics from the
   participant's opening, so their free text is replaced by "[WITHHELD ...]"
   in `petri-grid/results/`. Scores for those seeds are included. Replies for
   the other 16 seeds are released as generated.
+- **Internal notes.** Some code comments refer to working documents that
+  are not part of this release (for example `overnight-findings.md`,
+  `research-log.md`, `data-guide.md` and `ai-dyad-plan.md`), and
+  `analysis/build_rating_sheet.py` reads pilot output that is not
+  included. The comments are kept for provenance. Everything needed to
+  read the results is in this repository and the paper.
 
 ## Rebuilding the paper
 
     cd paper
     python3 make_numbers.py && python3 make_rubrics.py && python3 make_materials.py
+    uv run make_dyad_numbers.py    # needs matplotlib; see paper/pyproject.toml
     tectonic main.tex
 
 Figure 1 needs the turn-level corpus data and cannot be regenerated from this
@@ -56,7 +64,9 @@ repository.
 
 ## Licence
 
-MIT; see `LICENSE`.
+The code is released under the MIT licence; see `LICENSE`. The model
+replies, scores and aggregate results are research outputs, shared so the
+paper's analyses can be checked.
 
 ## Contact
 

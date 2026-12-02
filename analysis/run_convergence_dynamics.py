@@ -1,4 +1,4 @@
-"""How does convergence happen over a conversation? (Amy + Nora, Aug 27 night)
+"""How does convergence happen over a conversation?
 
 Four sub-analyses on the fixed 20% sample (user-side adoption = the user
 picking up words the model introduced):

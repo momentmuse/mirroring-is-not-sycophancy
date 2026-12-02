@@ -1,0 +1,6 @@
+[project]
+name = "mirroring-paper"
+version = "0.1.0"
+description = "Scripts that generate the paper's numbers, tables and anchor figure"
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.8"]

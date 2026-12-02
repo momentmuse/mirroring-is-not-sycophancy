@@ -5,7 +5,7 @@ is sent to both. turn_measures() scores each strand in isolation, so a word
 the user picked up from model B is (a) invisible as adoption in strand A and
 (b) recorded there as human-originated — and if model A later echoes it,
 model A gets human-adoption credit for what is really B->A transfer relayed
-by the human. Flagged in Amy's methodology review (Sept 2026). The bias
+by the human. Flagged in an internal methodology review (Sept 2026). The bias
 directions: strand-level scoring deflates the AI->human level (misses
 other-model words) and inflates the human->AI level (relayed words count as
 human vocabulary). Both push the measured asymmetry up. Within-pair vote

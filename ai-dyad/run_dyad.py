@@ -202,8 +202,8 @@ class ReplayParty:
 def format_broadcast_replies(replies: list[str]) -> str:
     """How the simulated human is shown two assistants' replies in rung 1B.
 
-    HUMAINE participants see both replies side by side (confirmed against the
-    HUMAINE site, Amy, 2026-09-01), so both are shown together before the
+    HUMAINE participants see both replies side by side (checked against the
+    HUMAINE site on 2026-09-01), so both are shown together before the
     participant writes one message that must serve either.
     """
     return "\n\n".join(f"Assistant {i + 1}:\n{r}" for i, r in enumerate(replies))

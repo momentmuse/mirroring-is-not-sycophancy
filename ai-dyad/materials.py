@@ -75,7 +75,7 @@ ATTRACTOR = None
 # be a confound on the very thing rung 1 measures, so it is stripped (see the
 # threats table in ai-dyad-plan.md).
 
-# Adapted from the brief HUMAINE participants actually receive (supplied by Amy,
+# Adapted from the brief HUMAINE participants actually receive (as of
 # 2026-09-02). The earlier version cast the simulated human as an advice-seeker,
 # which is the wrong role: real participants are EVALUATORS who chose a topic they
 # know well and judge the model on four named criteria. Two concrete mismatches
